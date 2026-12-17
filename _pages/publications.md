@@ -1,11 +1,14 @@
 ---
 layout: page
 permalink: /publications/
-title: publications
+title: Publications
 description: Publications, manuscripts, and selected presentations in graph machine learning, graph limits, network science, quantum decoding, and computational biology.
 nav: true
 nav_order: 2
 ---
+
+<link rel="stylesheet" href="/assets/css/scholar.css">
+
 
 <!-- _pages/publications.md -->
 

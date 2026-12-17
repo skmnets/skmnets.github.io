@@ -1,0 +1,5 @@
+:root,html[data-theme="light"]{--global-theme-color:#086f6b;--global-hover-color:#055a56;--global-text-color:#203448;--global-bg-color:#fcfcf9}
+html[data-theme="dark"]{--global-theme-color:#78d7c7;--global-hover-color:#a5ecdd;--global-text-color:#e6edf3;--global-bg-color:#101d29}
+body{font-family:Inter,"Segoe UI",Arial,sans-serif;font-weight:400;line-height:1.65}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:500}
+nav a{text-transform:capitalize}

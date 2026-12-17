@@ -3,12 +3,15 @@ layout: page
 permalink: /vision/
 title: vision
 description: Mathematical Foundations of Learning and Computation on Networks — research vision, intellectual origins, and curated references.
-nav: true
+nav: false
 nav_order: 1
 mermaid:
   enabled: true
   zoomable: true
 ---
+
+<link rel="stylesheet" href="/assets/css/scholar.css">
+
 
 ## Mathematical Foundations of Learning and Computation on Networks
 

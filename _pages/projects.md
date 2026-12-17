@@ -1,15 +1,30 @@
 ---
 layout: page
-title: projects
+title: Research
 permalink: /projects/
 description: Core doctoral research, ongoing explorations, and collaborative applications across graph limits, expressivity, and networked systems.
 nav: true
-nav_order: 3
+nav_order: 1
 display_categories: [Core Doctoral Research, Ongoing Explorations, Collaborative Applications]
 horizontal: false
 ---
 
-These projects examine how mathematical and network structures govern learning, representation, sparsity, and computational efficiency. They are organized by maturity into **Core Doctoral Research**, **Ongoing Explorations**, and **Collaborative Applications**—linking graph-limit theory and controlled computational experiments across neural systems, emerging hardware substrates, and biological networks.
+<link rel="stylesheet" href="/assets/css/scholar.css">
+
+
+### Graph limits and learning dynamics
+
+I use graphons, graphops and neural kernels to study how connectivity and sparsity shape learning as networks grow.
+
+### Graph representation learning
+
+I study how information moves through a graph, which routes help a particular task, and which structures a neural network can distinguish.
+
+### Networked computation
+
+I explore how network structure can guide quantum error correction, probabilistic computing and applications in biology.
+
+[Read my research vision and references](/vision/) · [Academic philosophy](/philosophy/)
 
 <!-- pages/projects.md -->
 <div class="projects">

@@ -1,11 +1,18 @@
 ---
 layout: page
 permalink: /philosophy/
-title: philosophy
+title: Writing
 description: Academic philosophy — mentorship, student well-being, institutional development, and contributing to the Indian academic ecosystem.
 nav: true
-nav_order: 4
+nav_order: 5
 ---
+
+<link rel="stylesheet" href="/assets/css/scholar.css">
+
+
+[Research vision and reading list](/vision/) · [Academic philosophy](#academic-philosophy)
+
+## Academic philosophy
 
 ### Why Academia
 
@@ -22,3 +29,7 @@ Scientifically, I am drawn to questions that cross disciplinary boundaries—con
 - **Scientific excellence and human well-being are complementary:** rigorous scholarship cannot thrive at the expense of student mental health, and institutions must maintain structures that recognize distress early and respond constructively with both academic and personal support.
 
 Building a meaningful life as a scientist and educator means caring as deeply about the people and institutions doing the research as about the theorems and algorithms they produce.
+
+## Background
+
+Before joining UCF IEMS, I completed an M.S. in Mathematical Science at UCF (UCF Dean's Fellowship) and a BS–MS Dual Degree in Mathematical Sciences at [IISER Kolkata](https://www.iiserkol.ac.in/) (supported by the DST INSPIRE-SHE Scholarship, Government of India).
