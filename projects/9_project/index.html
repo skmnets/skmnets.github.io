@@ -1,0 +1,204 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Size Transferability of Sparse Covariance Neural Networks: A Joint Marked Graphop Framework | Siddhi Kanta Mishra </title> <meta name="author" content="Siddhi Kanta Mishra"> <meta name="description" content="Covariance-aware stability, threshold-margin control, and marked graphop action convergence for sparse VNNs. Working preprint (Dec 2026)."> <meta name="keywords" content="mathematical foundations of learning and computation on networks, graph machine learning, graph limits, graphops, graphons, sparse neural networks, neural ODEs, quantum LDPC decoding, structural probing, UCF, Siddhi Kanta Mishra"> <meta property="og:site_name" content="Siddhi Kanta Mishra"> <meta property="og:type" content="website"> <meta property="og:title" content="Siddhi Kanta Mishra | Size Transferability of Sparse Covariance Neural Networks: A Joint Marked Graphop Framework"> <meta property="og:url" content="https://skmnets.github.io/projects/9_project/"> <meta property="og:description" content="Covariance-aware stability, threshold-margin control, and marked graphop action convergence for sparse VNNs. Working preprint (Dec 2026)."> <meta property="og:image" content="https://skmnets.github.io/assets/img/prof_pic.png"> <meta property="og:locale" content="en"> <meta name="twitter:card" content="summary"> <meta name="twitter:title" content="Size Transferability of Sparse Covariance Neural Networks: A Joint Marked Graphop Framework"> <meta name="twitter:description" content="Covariance-aware stability, threshold-margin control, and marked graphop action convergence for sparse VNNs. Working preprint (Dec 2026)."> <meta name="twitter:image" content="https://skmnets.github.io/assets/img/prof_pic.png"> <script type="application/ld+json">
+    {
+        "author":
+        {
+            "@type": "Person",
+            "name": "Siddhi Kanta Mishra"
+        },
+        "url": "https://skmnets.github.io/projects/9_project/",
+        "@type": "WebSite",
+        "description": "Covariance-aware stability, threshold-margin control, and marked graphop action convergence for sparse VNNs. Working preprint (Dec 2026).",
+        "headline": "Size Transferability of Sparse Covariance Neural Networks: A Joint Marked Graphop Framework",
+        
+        "sameAs": ["https://scholar.google.com/citations?user=Rd2vryMAAAAJ","https://github.com/skmnets","https://openreview.net/profile?id=~Siddhi_Kanta_Mishra1","https://www.linkedin.com/in/siddhi-kanta-mishra-9b7487133"],
+        
+        "name": "Siddhi Kanta Mishra",
+        "@context": "https://schema.org"
+    }
+  </script> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 930px;
+  }
+</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%E2%9A%9B%EF%B8%8F&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://skmnets.github.io/projects/9_project/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> Siddhi Kanta Mishra </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">about </a> </li> <li class="nav-item "> <a class="nav-link" href="/vision/">vision </a> </li> <li class="nav-item "> <a class="nav-link" href="/publications/">publications </a> </li> <li class="nav-item active"> <a class="nav-link" href="/projects/">projects <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/philosophy/">philosophy </a> </li> <li class="nav-item "> <a class="nav-link" href="/teaching/">teaching </a> </li> <li class="nav-item "> <a class="nav-link" href="/cv/">CV </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">Size Transferability of Sparse Covariance Neural Networks: A Joint Marked Graphop Framework</h1> <p class="post-description">Covariance-aware stability, threshold-margin control, and marked graphop action convergence for sparse VNNs. Working preprint (Dec 2026).</p> </header> <article> <h3 id="connection-to-research-vision">Connection to Research Vision</h3> <p>Connecting <strong>Primary Research Program I</strong> (<em>Graph Limits &amp; Graphops</em>) with <strong>Primary Research Program II</strong> (<em>Covariance-Informed Representations</em>), this work develops a distributional and reconstruction-risk transferability theory when the graph shift itself is a data-estimated, signed, thresholded covariance matrix.</p> <h3 id="research-question">Research Question</h3> <p>Sparse covariance neural networks (S-VNNs) propagate signals over hard-thresholded empirical covariance matrices $\overline{C}_n = M_n \odot \widehat{C}_n$. Unlike fixed graph shifts, discarded off-mask covariances still couple with the input distribution. When do fixed-parameter S-VNNs preserve output laws and Gaussian reconstruction risks across feature dimensions under imperfect covariance estimation?</p> <h3 id="approach">Approach</h3> <p>The framework separates finite-sample estimation error from structural variation across dimensions. First, it derives localized average-node stability certificates and first-layer Gaussian ReLU error bounds using a weighted threshold-margin mass $\mathcal{M}<em>n(u)$ rather than exact mask recovery. Second, it identifies the covariance-decorated rooted neighborhood $\mathcal{N}_R(i)$ as the sufficient structural object and constructs a faithful uncolored bounded-degree encoding connecting marked action convergence ($d</em>{\mathrm{act}}^{R,h}$) to decorated local convergence.</p> <h3 id="main-results">Main Results</h3> <ul> <li> <table> <tbody> <tr> <td> <strong>Stability Without Exact Mask Recovery</strong>: Combines normalized Frobenius bounds, localized nonlinear influence recursions, and exact first-layer Gaussian ReLU errors with a weighted threshold-margin mass $\mathcal{M}<em>n(u) = n^{-1}\sum</em>{i \neq j} C_{n,ij}^2 \mathbf{1}{</td> <td> </td> <td>C_{n,ij}</td> <td>- \tau</td> <td>\le u}$, showing Wasserstein output-law stability when $t_n / \log n \to \infty$ even with mask flips.</td> </tr> </tbody> </table> </li> <li> <strong>Joint Marked Graphop Transferability</strong>: Demonstrates via same-mask controls why mask-only and retained-operator-only metrics fail, then proves marked action-to-local continuity ($\delta_{R,h} \le \omega(d_{\mathrm{act}}^{R,h})$) and empirical cross-dimensional Wasserstein and Gaussian reconstruction-risk bounds.</li> <li> <strong>Tighter Certificates &amp; Scaling</strong>: On path-covariance families, localized and Gaussian first-layer refinements lower the median bound-to-error ratio from $538.7$ to $8.95$, while single-edge perturbations exhibit $O(n^{-1})$ average-node error decay.</li> <li> <strong>Reconstruction &amp; Design Trade-offs</strong>: Frozen S-VNN denoisers trained at dimension $128$ maintain near-optimal MSE up to dimension $2048$ under matched block covariance families; radial power-grid voltage simulations demonstrate matched transfer ($33 \to 512$ buses) alongside failure under spectral shift; and a 192-network design study shows joint structural–statistical scores rank risk drift better than statistical scores alone (median Spearman $0.480$ vs. $0.407$), while highlighting a stability–accuracy trade-off.</li> </ul> <h3 id="publication--status">Publication / Status</h3> <p>Working preprint (December 2026). <em>(Also complements broader explorations in <a href="/projects/7_project/">Representation, Expressivity, and Structural Probing</a>.)</em></p> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Siddhi Kanta Mishra. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. Last updated: December 17, 2026. </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/assets/al_math/js/mathjax-setup.js"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script> <script async src="https://badge.dimensions.ai/badge.js"></script> <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "15a082c6b92e4e58ba7111f4e563ca91"}'></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/assets/al_img_tools/js/zoom.js"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+    addBackToTop();
+  </script> <script type="module" src="/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/assets/al_search/js/search-setup.js"></script> <script>
+// get the ninja-keys element
+const ninja = document.querySelector('ninja-keys');
+
+// add the home and posts menu items
+ninja.data = [{
+    id: "nav-about",
+    title: "about",
+    section: "Navigation",
+    handler: () => {
+      window.location.href = "/";
+    },
+  },{id: "nav-vision",
+          title: "vision",
+          description: "Mathematical Foundations of Learning and Computation on Networks — research vision, intellectual origins, and curated references.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/vision/";
+          },
+        },{id: "nav-publications",
+          title: "publications",
+          description: "Publications, manuscripts, and selected presentations in graph machine learning, graph limits, network science, quantum decoding, and computational biology.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/publications/";
+          },
+        },{id: "nav-projects",
+          title: "projects",
+          description: "Core doctoral research, ongoing explorations, and collaborative applications across graph limits, expressivity, and networked systems.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/projects/";
+          },
+        },{id: "nav-philosophy",
+          title: "philosophy",
+          description: "Academic philosophy — mentorship, student well-being, institutional development, and contributing to the Indian academic ecosystem.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/philosophy/";
+          },
+        },{id: "nav-teaching",
+          title: "teaching",
+          description: "Courses and teaching appointments at the University of Central Florida and IISER Kolkata.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/teaching/";
+          },
+        },{id: "nav-cv",
+          title: "CV",
+          description: "Ph.D. researcher in Industrial Engineering and Management Systems at the University of Central Florida and Graduate Research Assistant in the Complex Adaptive Systems Laboratory (CASL). Research focuses on the mathematical foundations of learning and computation on networks—spanning graph limits, graphops, neural kernel limits, task-conditioned communication, graph diffusion, architectural expressivity, and network topology in emerging computing substrates.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/cv/";
+          },
+        },{id: "news-presented-work-on-combinatorial-gene-regulatory-inference-at-the-gen-and-mlgenx-workshops-at-iclr-2026",
+          title: 'Presented work on combinatorial gene-regulatory inference at the Gen² and MLGenX workshops at...',
+          description: "",
+          section: "News",},{id: "news-mocdiff-our-work-on-motif-constrained-discrete-diffusion-for-molecular-generation-accepted-to-the-icml-2026-workshop-on-generative-and-agentic-ai-for-biology",
+          title: 'MoCDiff, our work on motif-constrained discrete diffusion for molecular generation, accepted to the...',
+          description: "",
+          section: "News",},{id: "news-two-papers-accepted-at-the-learning-on-graphs-conference-log-2026-on-normalized-routing-limits-in-pruned-neural-networks-and-community-information-horizons-in-discrete-graph-diffusion-pmlr",
+          title: 'Two papers accepted at the Learning on Graphs Conference (LoG 2026) on normalized...',
+          description: "",
+          section: "News",},{id: "news-paper-which-communication-routes-help-a-gnn-a-graphon-theory-of-task-conditioned-edge-sensitivity-accepted-to-the-international-conference-on-learning-representations-iclr-2027",
+          title: 'Paper “Which Communication Routes Help a GNN? A Graphon Theory of Task-Conditioned Edge...',
+          description: "",
+          section: "News",},{id: "projects-normalized-routing-limits-for-pruned-neural-networks",
+          title: 'Normalized Routing Limits for Pruned Neural Networks',
+          description: "NNGP and NTK limits across density regimes under local retained-fan-in scaling. Accepted at LoG 2026 (PMLR).",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/1_project/";
+            },},{id: "projects-community-information-horizons-in-discrete-graph-diffusion",
+          title: 'Community Information Horizons in Discrete Graph Diffusion',
+          description: "Graphon analysis of spectral contraction, size-aware SNR coordinates, and the alignment switch. Accepted at LoG 2026 (PMLR).",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/2_project/";
+            },},{id: "projects-which-communication-routes-help-a-gnn",
+          title: 'Which Communication Routes Help a GNN?',
+          description: "Task-conditioned edge sensitivity, activation-gated adjoints, and cross-resolution transfer via graphons. Accepted at ICLR 2027.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/3_project/";
+            },},{id: "projects-mocdiff-efficient-motif-constrained-discrete-diffusion",
+          title: 'MoCDiff: Efficient Motif-Constrained Discrete Diffusion',
+          description: "Motif-aware serialization (mSENT) and optimized constrained sampling for molecular graph generation. ICML 2026 Workshop.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/4_project/";
+            },},{id: "projects-exact-set-discovery-in-gene-regulatory-networks",
+          title: 'Exact Set Discovery in Gene Regulatory Networks',
+          description: "Reframing GRN inference from pairwise edge classification to exact combinatorial regulator team discovery. ICLR 2026 Workshops.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/5_project/";
+            },},{id: "projects-when-do-population-models-capture-neural-ode-dynamics",
+          title: 'When Do Population Models Capture Neural ODE Dynamics?',
+          description: "Exact graphon embedding, projection closure residuals, nested attribution, and finite-horizon stability for neural ODEs. Under review at AISTATS 2027.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/6_project/";
+            },},{id: "projects-task-conditioned-structural-probing-on-graphs",
+          title: 'Task-Conditioned Structural Probing on Graphs',
+          description: "Estimator-aware probing geometries, exact variance identities, and representation trade-offs. Working manuscript (Nov 2026).",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/7_project/";
+            },},{id: "projects-size-independent-spectral-damping-for-quantum-ldpc-decoding",
+          title: 'Size-Independent Spectral Damping for Quantum LDPC Decoding',
+          description: "Signed message Jacobians, closed-form minimax spectral regret, and Tanner-graph dynamics in qLDPC decoding (plus thermodynamic computing). Working preprint (Dec 2026).",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/8_project/";
+            },},{id: "projects-size-transferability-of-sparse-covariance-neural-networks-a-joint-marked-graphop-framework",
+          title: 'Size Transferability of Sparse Covariance Neural Networks: A Joint Marked Graphop Framework',
+          description: "Covariance-aware stability, threshold-margin control, and marked graphop action convergence for sparse VNNs. Working preprint (Dec 2026).",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/9_project/";
+            },},{
+        id: 'social-scholar',
+        title: 'Google Scholar',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://scholar.google.com/citations?user=Rd2vryMAAAAJ", "_blank");
+        },
+      },{
+        id: 'social-github',
+        title: 'GitHub',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://github.com/skmnets", "_blank");
+        },
+      },{
+        id: 'social-email',
+        title: 'email',
+        section: 'Socials',
+        handler: () => {
+          window.open("mailto:%53%69%64%64%68%69%4B%61%6E%74%61.%4D%69%73%68%72%61@%75%63%66.%65%64%75", "_blank");
+        },
+      },{
+        id: 'social-openreview',
+        title: 'Openreview',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://openreview.net/profile?id=~Siddhi_Kanta_Mishra1", "_blank");
+        },
+      },{
+        id: 'social-linkedin',
+        title: 'LinkedIn',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.linkedin.com/in/siddhi-kanta-mishra-9b7487133", "_blank");
+        },
+      },{
+      id: 'light-theme',
+      title: 'Change theme to light',
+      description: 'Change the theme of the site to Light',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("light");
+      },
+    },
+    {
+      id: 'dark-theme',
+      title: 'Change theme to dark',
+      description: 'Change the theme of the site to Dark',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("dark");
+      },
+    },
+    {
+      id: 'system-theme',
+      title: 'Use system default theme',
+      description: 'Change the theme of the site to System Default',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("system");
+      },
+    },];
+
+</script> <script src="/assets/al_search/js/shortcut-key.js"></script> </body> </html>
