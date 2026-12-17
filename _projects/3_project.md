@@ -1,11 +1,15 @@
 ---
 layout: page
-title: Learning Where to Communicate in GNNs
-description: Task-conditioned edge scores, activation-gated adjoints, and cross-size transfer via graph limits. Under review at ICLR 2027.
+title: "Which Communication Routes Help a GNN?"
+description: Task-conditioned edge sensitivity, activation-gated adjoints, and cross-resolution transfer via graphons. Accepted at ICLR 2027.
 importance: 3
-category: Research
+category: Core Doctoral Research
 related_publications: true
 ---
+
+### Connection to Research Vision
+
+Directly instantiating the forward–backward hierarchy in **Primary Research Program I**, this work couples forward representation differences with backward adjoint task sensitivities on graphons to analyze how communication structure shapes learning objectives across graph sizes.
 
 ### Research Question
 
@@ -13,7 +17,7 @@ Graph neural networks move information along edges, but which communication rout
 
 ### Approach
 
-The problem is addressed through a task-conditioned edge sensitivity derived from the downstream objective. Graph limits provide a common population coordinate system in which these sensitivities can be compared across resolutions.
+The problem is addressed through a signed, task-conditioned edge sensitivity derived from the downstream objective. Graph limits provide a common population coordinate system in which these sensitivities can be compared across resolutions.
 
 ### Main Results
 
@@ -30,4 +34,4 @@ For nonlinear residual message passing, the edge score is obtained exactly throu
 
 ### Publication / Status
 
-Manuscript under review at ICLR 2027.
+Accepted at the **International Conference on Learning Representations (ICLR 2027)** ([OpenReview](https://openreview.net/forum?id=Tea9ZCePz6)).

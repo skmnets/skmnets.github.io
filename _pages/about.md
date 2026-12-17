@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: "PhD Student at UCF · Graph Machine Learning · Graph Limits · Network Science"
+subtitle: "Ph.D. Researcher at UCF · Mathematical Foundations of Learning & Computation on Networks"
 
 profile:
   align: right
@@ -25,25 +25,22 @@ latest_posts:
   enabled: false
 ---
 
-I am a PhD student in Industrial Engineering and Management Systems at the [University of Central Florida (UCF)](https://www.ucf.edu/) and a Graduate Research Assistant in the [Complex Adaptive Systems Laboratory (CASL)](https://biomind-eng.github.io/biomind/labs/casl.html), advised by [Prof. Ivan Garibay](https://www.cecs.ucf.edu/faculty/ivan-garibay/).
+I am a Ph.D. researcher in Industrial Engineering and Management Systems at the [University of Central Florida (UCF)](https://www.ucf.edu/) and a Graduate Research Assistant in the [Complex Adaptive Systems Laboratory (CASL)](https://biomind-eng.github.io/biomind/labs/casl.html), advised by [Prof. Ivan Garibay](https://www.cecs.ucf.edu/faculty/ivan-garibay/). Before joining UCF IEMS, I completed an M.S. in Mathematical Science at UCF (UCF Dean's Fellowship) and a BS–MS Dual Degree in Mathematical Sciences at [IISER Kolkata](https://www.iiserkol.ac.in/) (supported by the DST INSPIRE-SHE Scholarship, Government of India).
 
-My research lies at the intersection of graph machine learning, graph limits, network science, and mathematical machine learning. I am particularly interested in mathematical and population-level descriptions of how information is routed, transformed, and recovered in learning systems defined on networks.
+My research lies at the intersection of mathematics, artificial intelligence, network science, and computational systems. I am broadly interested in understanding how the underlying mathematical and network structures of learning systems govern their dynamics, representations, and computational capabilities. My approach is primarily theory-first, paired with controlled computational experiments to test the scope and limits of mathematical ideas.
 
-Before joining UCF IEMS, I completed an M.S. in Mathematical Science at UCF, where I was a recipient of the UCF Dean's Fellowship, and a BS–MS Dual Degree in Mathematical Sciences at [IISER Kolkata](https://www.iiserkol.ac.in/), supported by the INSPIRE Scholarship for Higher Education (INSPIRE-SHE) from the Department of Science and Technology, Government of India.
+My doctoral research investigates graph limits, graphons, graphops, and operator-theoretic frameworks as mathematically tractable lenses for large-scale learning systems—with particular emphasis on connectivity, sparsity, information propagation, and population-level approximations. A complementary direction examines the expressive power of learning architectures and the development of mathematically principled positional and structural representations. Beyond conventional machine learning, I am interested in how network topology can inform emerging computational paradigms, including thermodynamic computing and quantum error correction, alongside collaborative applications in biological and molecular networks. Over the longer term, I aim to build an independent research program while contributing to academic institutions, scientific mentorship, and the research ecosystem in India.
 
-### Research
+### Research Identity
 
-#### Graph Limits for Task-Conditioned Communication
-Graph neural networks communicate along edges, but the usefulness of a communication route depends on the task being solved. We study how message-passing structure should adapt to a downstream objective and how task-dependent communication patterns can be compared across graph resolutions. This is addressed through graph-limit representations that provide a common population coordinate system, together with task-conditioned edge sensitivities that identify whether strengthening or weakening a route locally improves the objective.
+My scientific agenda centers on three overarching questions (expanded in my [Research Vision]({{ '/vision/' | relative_url }}) and [Academic Philosophy]({{ '/philosophy/' | relative_url }})):
 
-#### Sparse Neural Routing and Kernel Limits
-What mathematical structure survives when neural networks become increasingly sparse as their width grows? This work develops continuum limits for pruned neural networks and shows that normalized routing structure, rather than raw connection density, governs meaningful NNGP and NTK behavior across sparsity regimes. The analysis provides a way to characterize when sparse architectures with very different densities induce the same limiting computation.
-
-#### Information Horizons in Graph Diffusion
-How much structural information remains recoverable as a graph is progressively corrupted by a diffusion process? We study this question using graphons, spectral structure, and size-aware signal-to-noise coordinates. The resulting analysis identifies distinct information horizons for detection, consistency, and exact recovery, and characterizes how reverse diffusion changes after information about the original source structure is no longer statistically identifiable.
-
-#### Collaborative Research
-Collaborative work also considers problems in generative modeling and computational biology, including motif-aware discrete diffusion for molecular generation and higher-order set models for combinatorial gene-regulatory inference.
+1. **Understanding — *How do learning systems work?***  
+   Developing continuum and operator-theoretic frameworks—via graph limits, graphons, graphops, neural kernels, and diffusion trajectories—to characterize information routing, learning dynamics, and population-level approximations.
+2. **Representation — *What can learning systems represent?***  
+   Investigating Weisfeiler–Leman expressivity bottlenecks, symmetries, higher-order and group-theoretic positional encodings, and structural probing beyond standard message passing.
+3. **Computation — *How can computational systems be improved?***  
+   Studying how network topology and spectral properties govern network optimization, probabilistic and thermodynamic sampling substrates, and quantum error-correcting decoders, as well as scientific applications in molecular generation and gene regulation.
 
 ## [News]({{ '/news/' | relative_url }})
 {% include news.liquid limit=true %}

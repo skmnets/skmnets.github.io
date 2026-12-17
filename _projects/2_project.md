@@ -1,11 +1,15 @@
 ---
 layout: page
 title: Community Information Horizons in Discrete Graph Diffusion
-description: Graphon analysis of spectral contraction, size-aware SNR coordinates, and the alignment switch. Forthcoming in PMLR at LoG 2026.
+description: Graphon analysis of spectral contraction, size-aware SNR coordinates, and the alignment switch. Accepted at LoG 2026 (PMLR).
 importance: 2
-category: Research
+category: Core Doctoral Research
 related_publications: true
 ---
+
+### Connection to Research Vision
+
+Within **Primary Research Program I**, this work uses continuum probability-graphon trajectories to study **information propagation and statistical recoverability** across network scales—separating sample-level source memory from learned population-level modes along generative diffusion paths.
 
 ### Research Question
 
@@ -27,4 +31,4 @@ Dense probability graphons provide a continuous state space for discrete binary 
 
 ### Publication / Status
 
-Accepted at the **Learning on Graphs Conference (LoG 2026)**; forthcoming in the *Proceedings of Machine Learning Research (PMLR)*.
+Accepted at the **Learning on Graphs Conference (LoG 2026)** ([OpenReview](https://openreview.net/forum?id=JfFK82bxG1); Proceedings of Machine Learning Research / PMLR).

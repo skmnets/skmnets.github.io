@@ -1,6 +1,6 @@
 cv:
   name: Siddhi Kanta Mishra
-  headline: "PhD Student · Graph Machine Learning · Graph Limits · Network Science"
+  headline: "Ph.D. Researcher · Mathematical Foundations of Learning & Computation on Networks"
   location: Orlando, FL
   email: SiddhiKanta.Mishra@ucf.edu
   website: https://skmnets.github.io/
@@ -50,8 +50,8 @@ cv:
         location: Orlando, FL
         summary: "Advisor: Prof. Ivan Garibay"
         highlights:
-          - "Research on graph machine learning, graph limits, sparse neural computation, and generative graph models. Current work develops theoretical and computational tools for task-conditioned communication in GNNs, continuum limits of sparse neural networks, and structural-information recovery in graph diffusion."
-        bullet: "**Graduate Research Assistant** · Complex Adaptive Systems Laboratory (CASL), UCF (2025–Present)<br>Advisor: Prof. Ivan Garibay<br>Research on graph machine learning, graph limits, sparse neural computation, and generative graph models. Current work develops theoretical and computational tools for task-conditioned communication in GNNs, continuum limits of sparse neural networks, and structural-information recovery in graph diffusion."
+          - "Research on the mathematical foundations of learning and computation on networks—spanning graph limits, graphops, sparse neural kernel limits, task-conditioned communication, graph diffusion, neural ODE population models, covariance networks, structural probing, and quantum LDPC decoding."
+        bullet: "**Graduate Research Assistant** · Complex Adaptive Systems Laboratory (CASL), UCF (2025–Present)<br>Advisor: Prof. Ivan Garibay<br>Research on the mathematical foundations of learning and computation on networks—spanning graph limits, graphops, sparse neural kernel limits, task-conditioned communication, graph diffusion, neural ODE population models, covariance networks, structural probing, and quantum LDPC decoding."
 
       - company: Institute of Mathematics, Freie Universität Berlin
         position: Research Intern
@@ -74,6 +74,16 @@ cv:
         bullet: "**Research Intern** · Indian Institute of Technology Goa (05/2020–01/2021)<br>Supervisor: Prof. Sunil Paul<br>Surveyed systemic-risk models in banking networks (Eisenberg–Noe, DebtRank) and compared structural properties of Indian and Mexican interbank networks."
 
     Publications:
+      - title: "Which Communication Routes Help a GNN? A Graphon Theory of Task-Conditioned Edge Sensitivity"
+        authors:
+          - "*Siddhi Kanta Mishra*"
+          - "Ivan Garibay"
+        journal: "International Conference on Learning Representations (ICLR 2027)"
+        publisher: "*Siddhi Kanta Mishra*, Ivan Garibay"
+        date: "2027"
+        url: "https://openreview.net/forum?id=Tea9ZCePz6"
+        summary: "**Peer-Reviewed Conference Proceedings** · Accepted at the International Conference on Learning Representations (ICLR 2027)."
+
       - title: "Normalized Routing Limits for Pruned Neural Networks: NNGP and NTK across Density Regimes"
         authors:
           - "*Siddhi Kanta Mishra*"
@@ -81,7 +91,8 @@ cv:
         journal: "Learning on Graphs Conference (LoG 2026), Proceedings of Machine Learning Research (PMLR)"
         publisher: "*Siddhi Kanta Mishra*, Ivan Garibay"
         date: "2026"
-        summary: "**Peer-Reviewed Conference Proceedings** · Learning on Graphs Conference (LoG 2026), Proceedings of Machine Learning Research (PMLR), forthcoming."
+        url: "https://openreview.net/forum?id=d1N55tbyIt"
+        summary: "**Peer-Reviewed Conference Proceedings** · Accepted at the Learning on Graphs Conference (LoG 2026), PMLR."
 
       - title: "Community Information Horizons in Discrete Graph Diffusion: A Graphon Analysis"
         authors:
@@ -90,16 +101,8 @@ cv:
         journal: "Learning on Graphs Conference (LoG 2026), Proceedings of Machine Learning Research (PMLR)"
         publisher: "*Siddhi Kanta Mishra*, Ivan Garibay"
         date: "2026"
-        summary: "**Peer-Reviewed Conference Proceedings** · Learning on Graphs Conference (LoG 2026), Proceedings of Machine Learning Research (PMLR), forthcoming."
-
-      - title: "Learning Where to Communicate in GNNs: Task-Conditioned Edge Scores Across Graph Sizes"
-        authors:
-          - "*Siddhi Kanta Mishra*"
-          - "Ivan Garibay"
-        journal: "Manuscript under review at ICLR 2027"
-        publisher: "*Siddhi Kanta Mishra*, Ivan Garibay"
-        date: "2026"
-        summary: "**Manuscript Under Review** · Manuscript under review at ICLR 2027."
+        url: "https://openreview.net/forum?id=JfFK82bxG1"
+        summary: "**Peer-Reviewed Conference Proceedings** · Accepted at the Learning on Graphs Conference (LoG 2026), PMLR."
 
       - title: "MoCDiff: Efficient Motif-Constrained Discrete Diffusion for Molecule Generation"
         authors:
@@ -135,6 +138,12 @@ cv:
         publisher: "*Siddhi Kanta Mishra*, Maryam Rahimimovassagh, Niloofar Yousefi, Ivan Garibay"
         date: "2026"
         summary: "**Workshop Papers** · Machine Learning for Genomics Explorations (MLGenX) Workshop at ICLR 2026."
+
+    Working Preprints & Manuscripts:
+      - bullet: "**When Do Population Models Capture Neural ODE Dynamics?** Manuscript under review at AISTATS 2027."
+      - bullet: "**Size Transferability of Sparse Covariance Neural Networks: A Joint Marked Graphop Framework.** Working preprint, December 2026."
+      - bullet: "**Size-Independent Spectral Damping for Quantum LDPC Decoding.** Working preprint, December 2026."
+      - bullet: "**Task-Conditioned Structural Probing on Graphs: Estimator-Aware Geometries, Neural Readouts, and Computational Trade-offs.** Working manuscript, November 2026."
 
     Selected Talks & Presentations:
       - bullet: "**From Graphons to Graphlets: A Graph-Limit Lens on Sparse Neural Connectivity and Training.** *Siddhi Kanta Mishra*, Ivan Garibay. Contributed oral presentation, Network Science Informs AI (NSIA) Satellite, NetSci 2026, Boston, MA."

@@ -2,16 +2,14 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Research initiatives across graph limits, sparse neural networks, and generative models.
+description: Core doctoral research, ongoing explorations, and collaborative applications across graph limits, expressivity, and networked systems.
 nav: true
-nav_order: 2
-display_categories: [Research]
+nav_order: 3
+display_categories: [Core Doctoral Research, Ongoing Explorations, Collaborative Applications]
 horizontal: false
 ---
 
-These projects investigate how network structure governs learning, communication, sparsity, and generative dynamics. The work combines graph limits, spectral methods, stochastic models, and neural-network theory with controlled computational experiments.
-
-Current directions span graph neural networks, sparse neural architectures, graph diffusion, and collaborative applications in molecular generation and computational biology.
+These projects examine how mathematical and network structures govern learning, representation, sparsity, and computational efficiency. They are organized by maturity into **Core Doctoral Research**, **Ongoing Explorations**, and **Collaborative Applications**—linking graph-limit theory and controlled computational experiments across neural systems, emerging hardware substrates, and biological networks.
 
 <!-- pages/projects.md -->
 <div class="projects">

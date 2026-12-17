@@ -1,11 +1,15 @@
 ---
 layout: page
 title: Normalized Routing Limits for Pruned Neural Networks
-description: NNGP and NTK limits across density regimes under local retained-fan-in scaling. Forthcoming in PMLR at LoG 2026.
+description: NNGP and NTK limits across density regimes under local retained-fan-in scaling. Accepted at LoG 2026 (PMLR).
 importance: 1
-category: Research
+category: Core Doctoral Research
 related_publications: true
 ---
+
+### Connection to Research Vision
+
+This project anchors **Primary Research Program I** (*Graph Limits as a Mathematical Lens for AI*) by showing how operator-theoretic limits—specifically row-Markov routing operators rather than collapsing adjacency graphons—preserve meaningful descriptions of forward propagation and backward sensitivity in severely pruned networks.
 
 ### Research Question
 
@@ -24,4 +28,4 @@ Under local retained-fan-in normalization ($1/\sqrt{d_i}$), the network does not
 
 ### Publication / Status
 
-Accepted at the **Learning on Graphs Conference (LoG 2026)**; forthcoming in the *Proceedings of Machine Learning Research (PMLR)*. Preliminary research presented as a contributed oral talk at the **NetSci 2026** NSIA Satellite.
+Accepted at the **Learning on Graphs Conference (LoG 2026)** ([OpenReview](https://openreview.net/forum?id=d1N55tbyIt); Proceedings of Machine Learning Research / PMLR). Preliminary research presented as a contributed oral talk at the **NetSci 2026** NSIA Satellite.

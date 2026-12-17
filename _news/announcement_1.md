@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Two papers accepted at the Learning on Graphs Conference (LoG 2026) on sparse neural routing limits and information horizons in graph diffusion. Both will appear in PMLR.
+Two papers accepted at the Learning on Graphs Conference (LoG 2026) on [normalized routing limits in pruned neural networks](https://openreview.net/forum?id=d1N55tbyIt) and [community information horizons in discrete graph diffusion](https://openreview.net/forum?id=JfFK82bxG1) (PMLR).

@@ -4,7 +4,7 @@ permalink: /teaching/
 title: teaching
 description: Courses and teaching appointments at the University of Central Florida and IISER Kolkata.
 nav: true
-nav_order: 3
+nav_order: 5
 ---
 
 ### University of Central Florida

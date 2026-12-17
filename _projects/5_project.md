@@ -3,9 +3,13 @@ layout: page
 title: Exact Set Discovery in Gene Regulatory Networks
 description: Reframing GRN inference from pairwise edge classification to exact combinatorial regulator team discovery. ICLR 2026 Workshops.
 importance: 5
-category: Collaborative Research
+category: Collaborative Applications
 related_publications: true
 ---
+
+### Connection to Research Vision
+
+Within **Networked Scientific Systems & Interdisciplinary Applications**, this collaborative work moves beyond pairwise biological interaction graphs to higher-order, non-additive set representations for combinatorial gene regulation.
 
 ### Research Question
 

@@ -3,9 +3,13 @@ layout: page
 title: 'MoCDiff: Efficient Motif-Constrained Discrete Diffusion'
 description: Motif-aware serialization (mSENT) and optimized constrained sampling for molecular graph generation. ICML 2026 Workshop.
 importance: 4
-category: Collaborative Research
+category: Collaborative Applications
 related_publications: true
 ---
+
+### Connection to Research Vision
+
+Within **Networked Scientific Systems & Interdisciplinary Applications**, this collaboration brings structured sequence representations and discrete graph diffusion to chemical and molecular spaces—connecting motif structure with constrained generative sampling.
 
 ### Research Question
 
