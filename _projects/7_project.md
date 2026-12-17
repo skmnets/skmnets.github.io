@@ -1,4 +1,5 @@
 ---
+published: false
 layout: page
 title: Task-Conditioned Structural Probing on Graphs
 description: Estimator-aware probing geometries, exact variance identities, and representation trade-offs. Working manuscript (Nov 2026).
@@ -9,7 +10,7 @@ related_publications: false
 
 ### Connection to Research Vision
 
-This project anchors **Primary Research Program II** (*Representation, Expressivity, and Structural Information*), studying how random-signal geometry can be tailored to specific structural computations rather than treating probing width or graph-distance heuristics uniformly—alongside broader exploratory work on group-theoretic ($SU(2)$ / rotary) and higher-order positional encodings.
+This project anchors **Primary Research Program II** (_Representation, Expressivity, and Structural Information_), studying how random-signal geometry can be tailored to specific structural computations rather than treating probing width or graph-distance heuristics uniformly—alongside broader exploratory work on group-theoretic ($SU(2)$ / rotary) and higher-order positional encodings.
 
 ### Research Question
 

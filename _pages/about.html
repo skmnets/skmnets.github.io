@@ -2,128 +2,178 @@
 layout: null
 title: Home
 permalink: /
-description: Siddhi Kanta Mishra studies graph limits, information propagation and learning on networks at the University of Central Florida.
+description: Siddhi Kanta Mishra studies theoretical machine learning and the interpretability of AI models at the University of Central Florida.
 ---
+
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Siddhi Kanta Mishra · Learning on Networks</title>
-  <meta name="description" content="{{ page.description }}">
-  <link rel="canonical" href="{{ '/' | absolute_url }}">
-  <meta property="og:image" content="{{ '/assets/img/prof_pic.png' | absolute_url }}">
-  <link rel="stylesheet" href="/assets/css/home.css">
-  <script>
-    try { document.documentElement.dataset.theme = localStorage.getItem("skm-theme") || ""; } catch {}
-  </script>
-</head>
-<body>
-<a class="skip" href="#content">Skip to content</a>
-<header>
-  <div class="wrap bar">
-    <a class="brand" href="/" aria-label="Siddhi Kanta Mishra home">
-      <svg width="39" height="39" viewBox="0 0 42 42" aria-hidden="true">
-        <path d="M6 13 23 4 36 16 29 36 9 32Z M6 13 29 36 23 4 9 32 36 16Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
-        <g fill="currentColor"><circle cx="6" cy="13" r="4"/><circle cx="23" cy="4" r="4"/><circle cx="36" cy="16" r="4"/><circle cx="29" cy="36" r="4"/><circle cx="9" cy="32" r="4"/></g>
-      </svg> SKM
-    </a>
-    <nav aria-label="Main">
-      <a href="/" aria-current="page">Home</a>
-      <a href="/projects/">Research</a>
-      <a href="/publications/">Publications</a>
-      <a href="/teaching/">Teaching</a>
-      <a href="/philosophy/">Writing</a>
-      <a href="/cv/">CV</a>
-    </nav>
-    <button id="theme" aria-label="Toggle dark mode" title="Toggle dark mode">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 14A9.2 9.2 0 0 1 10 3 9.3 9.3 0 1 0 21 14Z"/></svg>
-    </button>
-  </div>
-</header>
-<main class="wrap" id="content">
-  <section class="intro" aria-labelledby="name">
-    <div>
-      <div class="tag">Ph.D. researcher <span>·</span> University of Central Florida</div>
-      <h1 id="name">Siddhi Kanta Mishra</h1>
-      <p class="lead">I study how network structure shapes learning.</p>
-      <p>I use graph limits and operator theory to understand how information travels through neural networks, which connections matter for a task, and what changes as networks grow.</p>
-      <p>I’m a Ph.D. student in Industrial Engineering and Management Systems and a graduate research assistant at UCF’s <a href="https://biomind-eng.github.io/biomind/labs/casl.html">Complex Adaptive Systems Laboratory</a>, advised by <a href="https://www.cecs.ucf.edu/faculty/ivan-garibay/">Ivan Garibay</a>.</p>
-      <div class="contact">
-        <a href="mailto:SiddhiKanta.Mishra@ucf.edu"><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1" y="3" width="18" height="14" rx="2"/><path d="m2 5 8 6 8-6"/></svg> Email</a>
-        <a href="https://scholar.google.com/citations?user=Rd2vryMAAAAJ">Google Scholar</a>
-        <a href="https://github.com/skmnets">GitHub</a>
-        <a href="https://www.linkedin.com/in/siddhi-kanta-mishra-9b7487133/">LinkedIn</a>
-        <a href="/cv/">CV <span aria-hidden="true">↗</span></a>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Siddhi Kanta Mishra · Theoretical ML and Interpretability</title>
+    <meta name="description" content="{{ page.description }}" />
+    <link rel="canonical" href="{{ '/' | absolute_url }}" />
+    <meta property="og:image" content="{{ '/assets/img/prof_pic.png' | absolute_url }}" />
+    <link rel="stylesheet" href="/assets/css/home.css" />
+    <script>
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem("skm-theme") || "";
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="/" aria-label="Siddhi Kanta Mishra home">
+          <svg width="39" height="39" viewBox="0 0 42 42" aria-hidden="true">
+            <path d="M6 13 23 4 36 16 29 36 9 32Z M6 13 29 36 23 4 9 32 36 16Z" stroke="currentColor" stroke-width="1.5" fill="none" />
+            <g fill="currentColor">
+              <circle cx="6" cy="13" r="4" />
+              <circle cx="23" cy="4" r="4" />
+              <circle cx="36" cy="16" r="4" />
+              <circle cx="29" cy="36" r="4" />
+              <circle cx="9" cy="32" r="4" />
+            </g>
+          </svg>
+          SKM
+        </a>
+        <nav aria-label="Main">
+          <a href="/" aria-current="page">Home</a>
+          <a href="/vision/">Vision</a>
+          <a href="/projects/">Research</a>
+          <a href="/publications/">Publications</a>
+          <a href="/teaching/">Teaching</a>
+          <a href="/philosophy/">About</a>
+          <a href="/cv/">CV</a>
+        </nav>
+        <button id="theme" aria-label="Toggle dark mode" title="Toggle dark mode">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M21 14A9.2 9.2 0 0 1 10 3 9.3 9.3 0 1 0 21 14Z" />
+          </svg>
+        </button>
       </div>
-    </div>
-    <figure>
-      <img src="/assets/img/prof_pic.png" width="1024" height="655" alt="Siddhi Kanta Mishra presenting a slide on graph limits">
-      <figcaption>Presenting on graph limits</figcaption>
-    </figure>
-  </section>
-  <section class="news" aria-labelledby="news">
-    <div class="heading"><h2 id="news">Recent news</h2><a href="/news/">All news →</a></div>
-    {% assign updates = site.news | sort: 'date' | reverse %}
-    {% for item in updates limit:3 %}
-    <div class="update">
-      <time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%b %Y' }}</time>
-      <div>{% assign day = item.date | date: '%Y-%m-%d' %}{% case day %}
-        {% when '2026-12-17' %}Our <a href="https://openreview.net/forum?id=Tea9ZCePz6">paper on task-conditioned edge sensitivity in GNNs</a> was accepted at <strong>ICLR 2027</strong>.
-        {% when '2026-09-01' %}Two papers on neural network pruning and graph diffusion were accepted at <strong>LoG 2026</strong>.
-        {% when '2026-06-15' %}MoCDiff was accepted at the <strong>ICML 2026</strong> Workshop on Generative and Agentic AI for Biology.
-        {% else %}{% if item.inline %}{{ item.content | markdownify }}{% else %}<a href="{{ item.url }}">{{ item.title }}</a>{% endif %}{% endcase %}</div>
-    </div>
-    {% endfor %}
-  </section>
-  <section aria-labelledby="papers">
-    <div class="heading"><h2 id="papers">Selected publications</h2><a href="/publications/">All publications →</a></div>
-    <article>
-      <img src="/assets/img/skm/routes.svg" width="240" height="144" alt="Conceptual illustration of two paths through a graph">
-      <div>
-        <div class="tag">ICLR 2027</div>
-        <h3><a href="https://openreview.net/forum?id=Tea9ZCePz6">Which Communication Routes Help a GNN? A Graphon Theory of Task-Conditioned Edge Sensitivity</a></h3>
-        <div class="authors"><strong>Siddhi Kanta Mishra</strong> and Ivan Garibay</div>
-        <p>We identify which connections a graph neural network should strengthen or weaken to improve a particular task.</p>
-        <a class="action" href="https://openreview.net/forum?id=Tea9ZCePz6">OpenReview ↗</a>
-      </div>
-    </article>
-    <article>
-      <img src="/assets/img/skm/kernels.svg" width="240" height="144" alt="Conceptual illustration of a pruned network and a kernel matrix">
-      <div>
-        <div class="tag">LoG 2026</div>
-        <h3><a href="https://openreview.net/forum?id=d1N55tbyIt">Normalized Routing Limits for Pruned Neural Networks: NNGP and NTK across Density Regimes</a></h3>
-        <div class="authors"><strong>Siddhi Kanta Mishra</strong> and Ivan Garibay</div>
-        <p>We study how the connections left after pruning shape neural kernels as network width grows.</p>
-        <a class="action" href="https://openreview.net/forum?id=d1N55tbyIt">OpenReview ↗</a>
-      </div>
-    </article>
-    <article>
-      <img src="/assets/img/skm/diffusion.svg" width="240" height="144" alt="Conceptual illustration of a block structure fading during diffusion">
-      <div>
-        <div class="tag">LoG 2026</div>
-        <h3><a href="https://openreview.net/forum?id=JfFK82bxG1">Community Information Horizons in Discrete Graph Diffusion: A Graphon Analysis</a></h3>
-        <div class="authors"><strong>Siddhi Kanta Mishra</strong> and Ivan Garibay</div>
-        <p>We study how long community structure remains detectable as discrete diffusion adds noise to a graph.</p>
-        <a class="action" href="https://openreview.net/forum?id=JfFK82bxG1">OpenReview ↗</a>
-      </div>
-    </article>
-  </section>
-  <section class="more">
-    <h2>Research directions</h2>
-    <p>My work connects graph limits and learning dynamics, graph representation learning, and networked computation.</p>
-    <div class="contact"><a href="/projects/">Explore projects →</a><a href="/vision/">Research vision →</a><a href="/philosophy/">Academic philosophy →</a></div>
-  </section>
-</main>
-<footer class="wrap"><span>Siddhi Kanta Mishra · Orlando, Florida</span><a href="#content">Back to top ↑</a></footer>
-<script>
-  const toggle = document.getElementById("theme");
-  toggle.onclick = () => {
-    const root = document.documentElement;
-    const dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
-    root.dataset.theme = dark ? "light" : "dark";
-    try { localStorage.setItem("skm-theme", root.dataset.theme); } catch {}
-  };
-</script>
-</body>
+    </header>
+    <main class="wrap" id="content">
+      <section class="intro" aria-labelledby="name">
+        <div>
+          <div class="tag">Ph.D. researcher <span>·</span> University of Central Florida</div>
+          <h1 id="name">Siddhi Kanta Mishra</h1>
+          <p class="lead">I work on theoretical machine learning and the interpretability of AI models.</p>
+          <p>
+            Most of my work looks at large networked learning systems from a graph limit perspective. I use graphons to understand and characterise
+            learning dynamics in discrete graph diffusion, graph neural networks (GNNs) and pruned neural networks.
+          </p>
+          <p>
+            I’m a Ph.D. student in Industrial Engineering and Management Systems and a graduate research assistant at UCF’s
+            <a href="https://biomind-eng.github.io/biomind/labs/casl.html">Complex Adaptive Systems Laboratory</a>, advised by
+            <a href="https://www.cecs.ucf.edu/faculty/ivan-garibay/">Ivan Garibay</a>.
+          </p>
+          <p class="interests">
+            <strong>Areas of interest</strong> · Network science, graph ML, spectral graph theory and quantum error correction (QEC).
+          </p>
+          <div class="contact">
+            <a href="mailto:SiddhiKanta.Mishra@ucf.edu"
+              ><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <rect x="1" y="3" width="18" height="14" rx="2" />
+                <path d="m2 5 8 6 8-6" />
+              </svg>
+              Email</a
+            >
+            <a href="https://scholar.google.com/citations?user=Rd2vryMAAAAJ">Google Scholar</a>
+            <a href="https://github.com/skmnets">GitHub</a>
+            <a href="https://www.linkedin.com/in/siddhi-kanta-mishra-9b7487133/">LinkedIn</a>
+            <a href="/cv/">CV <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <figure>
+          <img src="/assets/img/prof_pic.png" width="1024" height="655" alt="Siddhi Kanta Mishra presenting a slide on graph limits" />
+          <figcaption>Presenting on graph limits</figcaption>
+        </figure>
+      </section>
+      <section class="news" aria-labelledby="news">
+        <div class="heading">
+          <h2 id="news">Recent news</h2>
+          <a href="/news/">All news →</a>
+        </div>
+        {% assign updates = site.news | sort: 'date' | reverse %} {% for item in updates limit:3 %}
+        <div class="update">
+          <time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%b %Y' }}</time>
+          <div>
+            {% assign day = item.date | date: '%Y-%m-%d' %}{% case day %} {% when '2026-12-17' %}Our
+            <a href="https://openreview.net/forum?id=Tea9ZCePz6">paper on task-conditioned edge sensitivity in GNNs</a> was accepted at
+            <strong>ICLR 2027</strong>. {% when '2026-09-01' %}Two papers on neural network pruning and graph diffusion were accepted at
+            <strong>LoG 2026</strong>. {% when '2026-06-15' %}MoCDiff was accepted at the <strong>ICML 2026</strong> Workshop on Generative and
+            Agentic AI for Biology. {% else %}{% if item.inline %}{{ item.content | markdownify }}{% else %}<a href="{{ item.url }}"
+              >{{ item.title }}</a
+            >{% endif %}{% endcase %}
+          </div>
+        </div>
+        {% endfor %}
+      </section>
+      <section aria-labelledby="papers">
+        <div class="heading">
+          <h2 id="papers">Selected publications</h2>
+          <a href="/publications/">All publications →</a>
+        </div>
+        <article>
+          <img src="/assets/img/skm/routes.svg" width="240" height="144" alt="Conceptual illustration of two paths through a graph" />
+          <div>
+            <div class="tag">ICLR 2027</div>
+            <h3>
+              <a href="https://openreview.net/forum?id=Tea9ZCePz6"
+                >Which Communication Routes Help a GNN? A Graphon Theory of Task-Conditioned Edge Sensitivity</a
+              >
+            </h3>
+            <div class="authors"><strong>Siddhi Kanta Mishra</strong> and Ivan Garibay</div>
+            <p>We estimate how strengthening or weakening a connection in a GNN affects the loss for a given task.</p>
+            <a class="action" href="https://openreview.net/forum?id=Tea9ZCePz6">OpenReview ↗</a>
+          </div>
+        </article>
+        <article>
+          <img src="/assets/img/skm/kernels.svg" width="240" height="144" alt="Conceptual illustration of a pruned network and a kernel matrix" />
+          <div>
+            <div class="tag">LoG 2026</div>
+            <h3>
+              <a href="https://openreview.net/forum?id=d1N55tbyIt"
+                >Normalized Routing Limits for Pruned Neural Networks: NNGP and NTK across Density Regimes</a
+              >
+            </h3>
+            <div class="authors"><strong>Siddhi Kanta Mishra</strong> and Ivan Garibay</div>
+            <p>We study how the connections left after pruning shape neural kernels as network width grows.</p>
+            <a class="action" href="https://openreview.net/forum?id=d1N55tbyIt">OpenReview ↗</a>
+          </div>
+        </article>
+        <article>
+          <img
+            src="/assets/img/skm/diffusion.svg"
+            width="240"
+            height="144"
+            alt="Conceptual illustration of a block structure fading during diffusion"
+          />
+          <div>
+            <div class="tag">LoG 2026</div>
+            <h3>
+              <a href="https://openreview.net/forum?id=JfFK82bxG1">Community Information Horizons in Discrete Graph Diffusion: A Graphon Analysis</a>
+            </h3>
+            <div class="authors"><strong>Siddhi Kanta Mishra</strong> and Ivan Garibay</div>
+            <p>We study how long community structure remains detectable as discrete diffusion adds noise to a graph.</p>
+            <a class="action" href="https://openreview.net/forum?id=JfFK82bxG1">OpenReview ↗</a>
+          </div>
+        </article>
+      </section>
+    </main>
+    <footer class="wrap"><span>Siddhi Kanta Mishra · Orlando, Florida</span><a href="#content">Back to top ↑</a></footer>
+    <script>
+      const toggle = document.getElementById("theme");
+      toggle.onclick = () => {
+        const root = document.documentElement;
+        const dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+        root.dataset.theme = dark ? "light" : "dark";
+        try {
+          localStorage.setItem("skm-theme", root.dataset.theme);
+        } catch {}
+      };
+    </script>
+  </body>
 </html>

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: page
 title: "Size-Independent Spectral Damping for Quantum LDPC Decoding"
 description: Signed message Jacobians, closed-form minimax spectral regret, and Tanner-graph dynamics in qLDPC decoding (plus thermodynamic computing). Working preprint (Dec 2026).
@@ -9,7 +10,7 @@ related_publications: false
 
 ### Connection to Research Vision
 
-Grounded in the overarching theme of **Computation** (*How can computational systems be improved?*), this direction applies spectral graph analysis and message-passing dynamics to fault-tolerant quantum error correction—complemented by early theoretical inquiry into network topology and sampling efficiency on Thermodynamic Sampling Units (TSUs).
+Grounded in the overarching theme of **Computation** (_How can computational systems be improved?_), this direction applies spectral graph analysis and message-passing dynamics to fault-tolerant quantum error correction—complemented by early theoretical inquiry into network topology and sampling efficiency on Thermodynamic Sampling Units (TSUs).
 
 ### Research Question
 
@@ -27,7 +28,8 @@ For parallel scaled min-sum BP over a variable-regular Tanner graph with extrins
 - **Mechanism & Scope Boundaries**: Trajectory diagnostics and reliability-order interventions support an oscillation-suppression and reliability-interface mechanism, while exploratory hypergraph-product studies ($d_v \in \{4, 5\}$) document clear boundary cases showing that spectral regret over a relaxed uncertainty set does not universally predict logical optimality.
 
 ### Complementary Interest: Thermodynamic Computing
-Alongside qLDPC decoding, a related exploratory interest investigates how coupling topology, spectral gaps, and statistical dependencies affect mixing efficiency in **Thermodynamic Sampling Units (TSUs)** and probabilistic hardware architectures *(theoretical inquiry only; no hardware construction claimed)*.
+
+Alongside qLDPC decoding, a related exploratory interest investigates how coupling topology, spectral gaps, and statistical dependencies affect mixing efficiency in **Thermodynamic Sampling Units (TSUs)** and probabilistic hardware architectures _(theoretical inquiry only; no hardware construction claimed)_.
 
 ### Publication / Status
 

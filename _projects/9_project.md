@@ -1,4 +1,5 @@
 ---
+published: false
 layout: page
 title: "Size Transferability of Sparse Covariance Neural Networks: A Joint Marked Graphop Framework"
 description: Covariance-aware stability, threshold-margin control, and marked graphop action convergence for sparse VNNs. Working preprint (Dec 2026).
@@ -9,7 +10,7 @@ related_publications: false
 
 ### Connection to Research Vision
 
-Connecting **Primary Research Program I** (*Graph Limits & Graphops*) with **Primary Research Program II** (*Covariance-Informed Representations*), this work develops a distributional and reconstruction-risk transferability theory when the graph shift itself is a data-estimated, signed, thresholded covariance matrix.
+Connecting **Primary Research Program I** (_Graph Limits & Graphops_) with **Primary Research Program II** (_Covariance-Informed Representations_), this work develops a distributional and reconstruction-risk transferability theory when the graph shift itself is a data-estimated, signed, thresholded covariance matrix.
 
 ### Research Question
 
@@ -28,4 +29,4 @@ The framework separates finite-sample estimation error from structural variation
 
 ### Publication / Status
 
-Working preprint (December 2026). *(Also complements broader explorations in [Representation, Expressivity, and Structural Probing]({{ '/projects/7_project/' | relative_url }}).)*
+Working preprint (December 2026). _(Also complements broader explorations in [Representation, Expressivity, and Structural Probing]({{ '/projects/7_project/' | relative_url }}).)_

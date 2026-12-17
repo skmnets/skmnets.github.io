@@ -2,81 +2,43 @@
 layout: page
 title: Research
 permalink: /projects/
-description: Core doctoral research, ongoing explorations, and collaborative applications across graph limits, expressivity, and networked systems.
+description: "The questions behind my conference and workshop papers."
 nav: true
-nav_order: 1
-display_categories: [Core Doctoral Research, Ongoing Explorations, Collaborative Applications]
-horizontal: false
+nav_order: 2
 ---
 
 <link rel="stylesheet" href="/assets/css/scholar.css">
 
+## Conference papers
 
-### Graph limits and learning dynamics
+### [Which communication routes help a GNN?](/projects/3_project/)
 
-I use graphons, graphops and neural kernels to study how connectivity and sparsity shape learning as networks grow.
+**ICLR 2027**
 
-### Graph representation learning
+Can we tell whether strengthening a connection will help a GNN with a particular task?
 
-I study how information moves through a graph, which routes help a particular task, and which structures a neural network can distinguish.
+### [Pruned neural networks](/projects/1_project/)
 
-### Networked computation
+**LoG 2026**
 
-I explore how network structure can guide quantum error correction, probabilistic computing and applications in biology.
+How does pruning affect the neural kernels of a wide network?
 
-[Read my research vision and references](/vision/) · [Academic philosophy](/philosophy/)
+### [Community information in discrete graph diffusion](/projects/2_project/)
 
-<!-- pages/projects.md -->
-<div class="projects">
-{% if site.enable_project_categories and page.display_categories %}
-  <!-- Display categorized projects -->
-  {% for category in page.display_categories %}
-  <a id="{{ category }}" href=".#{{ category }}">
-    <h2 class="category">{{ category }}</h2>
-  </a>
-  {% assign categorized_projects = site.projects | where: "category", category %}
-  {% assign sorted_projects = categorized_projects | sort: "importance" %}
-  <!-- Generate cards for each project -->
-  {% if page.horizontal %}
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-  {% endfor %}
+**LoG 2026**
 
-{% else %}
+How much noise can we add before communities become hard to detect?
 
-<!-- Display projects without categories -->
+## Workshop papers
 
-{% assign sorted_projects = site.projects | sort: "importance" %}
+### [MoCDiff](/projects/4_project/)
 
-  <!-- Generate cards for each project -->
+**ICML 2026 · Generative and Agentic AI for Biology Workshop**
 
-{% if page.horizontal %}
+How can we generate valid molecules more efficiently with discrete diffusion?
 
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-{% endif %}
-</div>
+### [Gene regulation](/projects/5_project/)
+
+**ICLR 2026 · Gen² and MLGenX Workshops**
+
+Can we identify the full set of transcription factors that regulate a gene together?

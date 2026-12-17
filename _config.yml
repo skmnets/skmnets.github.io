@@ -9,11 +9,11 @@ last_name: Mishra
 contact_note: >
   Ph.D. Researcher · Complex Adaptive Systems Laboratory · UCF
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Ph.D. researcher studying the mathematical foundations of learning and computation on networks—graph limits, graphops, GNN expressivity, neural dynamics, and quantum LDPC decoding—at the University of Central Florida.
+  Siddhi Kanta Mishra studies theoretical machine learning and the interpretability of AI models at the University of Central Florida.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: mathematical foundations of learning and computation on networks, graph machine learning, graph limits, graphops, graphons, sparse neural networks, neural ODEs, quantum LDPC decoding, structural probing, UCF, Siddhi Kanta Mishra
+keywords: Siddhi Kanta Mishra, UCF, theoretical machine learning, interpretability, network science, graph ML, graphons, graph limits, spectral graph theory, quantum error correction
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
@@ -219,6 +219,10 @@ kramdown:
 # Includes & excludes
 include: ["_pages"]
 exclude:
+  - _projects/6_project.md
+  - _projects/7_project.md
+  - _projects/8_project.md
+  - _projects/9_project.md
   - AGENTS.md
   - al-folio-upgrade-report.md
   - bin/

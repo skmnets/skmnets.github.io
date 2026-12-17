@@ -1,4 +1,5 @@
 ---
+published: false
 layout: page
 title: When Do Population Models Capture Neural ODE Dynamics?
 description: Exact graphon embedding, projection closure residuals, nested attribution, and finite-horizon stability for neural ODEs. Under review at AISTATS 2027.
@@ -9,7 +10,7 @@ related_publications: false
 
 ### Connection to Research Vision
 
-Within **Primary Research Program I** (*Graph Limits as a Mathematical Lens for AI*), this study investigates when high-dimensional continuous-depth neural systems admit autonomous low-dimensional population descriptions—turning coarse-graining into a measurable dynamical closure problem in signed, weighted graphon coordinates.
+Within **Primary Research Program I** (_Graph Limits as a Mathematical Lens for AI_), this study investigates when high-dimensional continuous-depth neural systems admit autonomous low-dimensional population descriptions—turning coarse-graining into a measurable dynamical closure problem in signed, weighted graphon coordinates.
 
 ### Research Question
 
