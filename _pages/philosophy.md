@@ -1,28 +1,20 @@
 ---
-layout: page
+layout: skm
 title: About
-permalink: /philosophy/
-description: "My background and why I chose academia."
+permalink: /about/
+description: "Academic background and personal interests."
 nav: true
-nav_order: 5
+nav_order: 4
 ---
 
-<link rel="stylesheet" href="/assets/css/scholar.css">
+<div class="bio-photo"><img src="/assets/img/prof_pic.png" alt="Siddhi Kanta Mishra presenting a slide on graph limits"></div>
 
-### Background
+I am a Ph.D. student in Industrial Engineering and Management Systems at the [University of Central Florida](https://www.ucf.edu/) (UCF), where I work with [Prof. Ivan Garibay](https://www.cecs.ucf.edu/faculty/ivan-garibay/) at the [Complex Adaptive Systems Laboratory](https://biomind-eng.github.io/biomind/labs/casl.html).
 
-Before joining UCF IEMS, I completed an M.S. in Mathematical Science at UCF (UCF Dean's Fellowship) and a BS–MS Dual Degree in Mathematical Sciences at [IISER Kolkata](https://www.iiserkol.ac.in/) (supported by the DST INSPIRE-SHE Scholarship, Government of India).
+Before joining the department, I completed my M.S. in Mathematical Science at UCF in 2025. I was a recipient of the UCF Dean's Fellowship during the 2022–23 academic year.
 
-### Why academia?
+I spent five years at the [Indian Institute of Science Education and Research Kolkata](https://www.iiserkol.ac.in/) (IISER Kolkata), where I completed my BS–MS dual degree in Mathematical Sciences in 2021. During this period, I was supported by the INSPIRE Scholarship for Higher Education from the Department of Science and Technology, Government of India.
 
-I spent five years at IISER Kolkata studying mathematics. Much of what I learnt there came from conversations with friends, seniors, juniors and faculty members outside the classroom.
+During my undergraduate years, I spent time at Freie Universität Berlin working with Prof. Günter M. Ziegler on topics in discrete mathematics and combinatorics, and at IIT Goa working with Prof. Sunil Paul on systemic risk in financial networks.
 
-I was also involved in student initiatives and career-related activities. One thing I took away from those years is that if I want to see certain changes in an institution, I should be willing to be a part of it and work towards those changes myself.
-
-In the long run, I hope to return to India and contribute to research and higher education there.
-
-### Mentorship
-
-I think students need time to explore questions they find interesting, make mistakes and change their minds about what they want to work on.
-
-Having spent several years as a student myself, I know how uncertain a research degree can feel. I would like students I work with to feel comfortable telling me when they are stuck, whether the difficulty is with the research itself or with something outside it.
+Outside academia, I enjoy playing cricket, solving Rubik's Cubes and occasionally playing the piano. I was an active competitive speedcuber for several years and won the East India Regional Championship in 2017. I also founded the Rubik's Club at IISER Kolkata in 2018 and the All IISER Cubing Society in 2021.

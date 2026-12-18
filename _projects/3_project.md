@@ -1,12 +1,12 @@
 ---
-layout: page
+layout: skm
 title: "Which Communication Routes Help a GNN?"
 description: "Can we tell whether strengthening a connection will help a GNN with a particular task?"
 importance: 3
 category: Conference papers
 ---
 
-<link rel="stylesheet" href="/assets/css/scholar.css">
+![Original overview figure from the paper](/assets/img/papers/edge-sensitivity-original.webp){: .project-figure }
 
 We computed how sensitive the loss is to a small change in an edge weight. The calculation uses the representations exchanged across the edge and the gradients we obtain by backpropagating the loss.
 

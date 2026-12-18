@@ -1,12 +1,12 @@
 ---
-layout: page
+layout: skm
 title: Normalized Routing Limits for Pruned Neural Networks
 description: "How does pruning affect the neural kernels of a wide network?"
 importance: 1
 category: Conference papers
 ---
 
-<link rel="stylesheet" href="/assets/css/scholar.css">
+![Original overview figure from the paper](/assets/img/papers/pruned-kernels-original.webp){: .project-figure }
 
 A pruning mask tells us which neurons in one layer receive inputs from which neurons in the previous layer. We treated the mask as a bipartite graph and studied what happens as the width increases.
 

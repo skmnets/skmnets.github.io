@@ -1,67 +1,36 @@
 ---
-layout: page
-permalink: /teaching/
+layout: skm
 title: Teaching
-description: Courses and teaching appointments at the University of Central Florida and IISER Kolkata.
+permalink: /teaching/
+description: "Teaching experience and interests."
 nav: true
-nav_order: 4
+nav_order: 3
 ---
 
-<link rel="stylesheet" href="/assets/css/scholar.css">
+I have worked as a teaching assistant for courses in mathematics, statistics, machine learning and computational social science at the University of Central Florida and IISER Kolkata.
 
-### University of Central Florida
+## University of Central Florida
 
-#### Graduate Teaching Assistant
+**Graduate Teaching Assistant**
 
-- **CAP 6318: Computational Analysis of Social Complexity**<br>
-  _Fall 2025, Fall 2026_<br>
-  **Theoretical concepts:**
-  - _Graphs:_ Algorithmic graph analysis and network representations
-  - _Game Theory:_ Strategic interaction and competitive dynamics
-  - _Agent-Based Models (ABM):_ Simulation of complex rule-based systems
-  - _Auction Theory:_ Game theory at scale in bidding markets
-  - _Blockchain:_ Cryptographically secure, public, distributed ledgers
-  - _Networks:_ Social, information, and financial network structures<br>
-    **Applications:** Twitter / social media dynamics, economic markets and trade networks, and computational social science.
+| Course                                                   | Semester                 |
+| -------------------------------------------------------- | ------------------------ |
+| CAP 6318 — Computational Analysis of Social Complexity   | Fall 2025, Fall 2026     |
+| IDC 6744 — Machine Learning for Modelling and Simulation | Fall 2026                |
+| CAP 6640 — Computer Understanding of Natural Language    | Spring 2026              |
+| STA 6704 — Statistical Data Mining Methodology II        | Summer 2025, Summer 2026 |
+| STA 5206 — Statistical Analysis                          | Fall 2025, Summer 2026   |
+| MSDA Bridge Program                                      | Summer 2025              |
+| Mathematics Success Center                               | Fall 2024, Spring 2025   |
+| Mathematics Assistance and Learning Lab                  | Fall 2022, Spring 2023   |
 
-- **CAP 6640: Computer Understanding of Natural Language** (_Master of Science in Data Analytics - MSDA Program_)<br>
-  _Spring 2026_<br>
-  **Core concepts:**
-  - _Text processing and representation:_ From raw text to meaningful features
-  - _Classical NLP and machine learning techniques:_ Foundations for language tasks
-  - _Deep learning evolution:_ Progression from RNNs to transformers to modern foundation models
-  - _Application engineering:_ Building production applications with modern LLM APIs and Retrieval-Augmented Generation (RAG) patterns
-  - _Agentic AI systems:_ Orchestrating LLMs with external tools, functions, and autonomous multi-step workflows<br>
-    **Applications & Domains:** Machine translation and multilingual systems, chatbots and conversational AI, search and information retrieval, sentiment analysis and text classification, summarization, and question answering across tech, healthcare, finance, and legal domains.
+## IISER Kolkata
 
-- **STA 6704: Statistical Data Mining Methodology II** (_MSDA Program_)<br>
-  _Summer 2025, Summer 2026_<br>
-  Graduate teaching assistant and grader for advanced statistical data mining and predictive modeling.
+| Course                    | Semester    |
+| ------------------------- | ----------- |
+| Probability I             | Spring 2021 |
+| Introduction to Economics | Spring 2021 |
 
-- **STA 5206: Statistical Analysis**<br>
-  _Fall 2025, Summer 2026_<br>
-  Graduate teaching assistant for foundational graduate-level statistical inference, hypothesis testing, and regression analysis.
+## Teaching interests
 
-- **MSDA Bridge Program** (_Statistics and Computer Science_)<br>
-  _Summer 2025_<br>
-  Supported incoming graduate cohort bridging mathematical statistics and computing fundamentals.
-
-- **Mathematics Success Center (MSC)**<br>
-  _Fall 2024, Spring 2025_<br>
-  Provided drop-in tutoring and recitation support across undergraduate and graduate mathematics courses.
-
-- **Mathematics Assistance and Learning Lab (MALL)**<br>
-  _Fall 2022, Spring 2023_<br>
-  Assisted undergraduate students with algebra, calculus, and mathematical problem-solving.
-
----
-
-### IISER Kolkata
-
-#### Graduate Teaching Assistant
-
-- **Introduction to Economics**<br>
-  _Spring 2021_
-
-- **Probability I**<br>
-  _Spring 2021_
+Probability, graph theory, network science, spectral graph theory, mathematical foundations of machine learning and statistical learning.
