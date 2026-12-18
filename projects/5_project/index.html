@@ -1,184 +1,21 @@
-<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Exact Set Discovery in Gene Regulatory Networks | Siddhi Kanta Mishra </title> <meta name="author" content="Siddhi Kanta Mishra"> <meta name="description" content="Can we identify the full set of transcription factors that regulate a gene together?"> <meta name="keywords" content="Siddhi Kanta Mishra, UCF, theoretical machine learning, interpretability, network science, graph ML, graphons, graph limits, spectral graph theory, quantum error correction"> <meta property="og:site_name" content="Siddhi Kanta Mishra"> <meta property="og:type" content="website"> <meta property="og:title" content="Siddhi Kanta Mishra | Exact Set Discovery in Gene Regulatory Networks"> <meta property="og:url" content="https://skmnets.github.io/projects/5_project/"> <meta property="og:description" content="Can we identify the full set of transcription factors that regulate a gene together?"> <meta property="og:image" content="https://skmnets.github.io/assets/img/prof_pic.png"> <meta property="og:locale" content="en"> <meta name="twitter:card" content="summary"> <meta name="twitter:title" content="Exact Set Discovery in Gene Regulatory Networks"> <meta name="twitter:description" content="Can we identify the full set of transcription factors that regulate a gene together?"> <meta name="twitter:image" content="https://skmnets.github.io/assets/img/prof_pic.png"> <script type="application/ld+json">
-    {
-        "author":
-        {
-            "@type": "Person",
-            "name": "Siddhi Kanta Mishra"
-        },
-        "url": "https://skmnets.github.io/projects/5_project/",
-        "@type": "WebSite",
-        "description": "Can we identify the full set of transcription factors that regulate a gene together?",
-        "headline": "Exact Set Discovery in Gene Regulatory Networks",
-        
-        "sameAs": ["https://scholar.google.com/citations?user=Rd2vryMAAAAJ","https://github.com/skmnets","https://openreview.net/profile?id=~Siddhi_Kanta_Mishra1","https://www.linkedin.com/in/siddhi-kanta-mishra-9b7487133"],
-        
-        "name": "Siddhi Kanta Mishra",
-        "@context": "https://schema.org"
-    }
-  </script> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
-  :root {
-    --max-content-width: 930px;
-  }
-</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%E2%9A%9B%EF%B8%8F&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://skmnets.github.io/projects/5_project/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
-    initTheme();
-  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> Siddhi Kanta Mishra </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">Home </a> </li> <li class="nav-item "> <a class="nav-link" href="/vision/">Vision </a> </li> <li class="nav-item active"> <a class="nav-link" href="/projects/">Research <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/publications/">Publications </a> </li> <li class="nav-item "> <a class="nav-link" href="/teaching/">Teaching </a> </li> <li class="nav-item "> <a class="nav-link" href="/philosophy/">About </a> </li> <li class="nav-item "> <a class="nav-link" href="/cv/">CV </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">Exact Set Discovery in Gene Regulatory Networks</h1> <p class="post-description">Can we identify the full set of transcription factors that regulate a gene together?</p> </header> <article> <link rel="stylesheet" href="/assets/css/scholar.css"> <p>A model that predicts individual regulatory links can miss how transcription factors act together. We first shortlisted candidate regulators for each target gene and then scored sets of candidates.</p> <p>We tested how often the model recovered the entire set on the SERGIO benchmark. For sets of three regulators, exact recovery improved from 22.2% to 34.2% when we accounted for interactions within the set.</p> <p>Presented across workshops at <strong>ICLR 2026</strong> (<em>Gen²</em> and <em>MLGenX</em>).</p> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Siddhi Kanta Mishra. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. Last updated: December 17, 2026. </div> </footer> <script>
-  window.alFolio = {
-    compatBootstrap: false
-  };
-</script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/assets/al_math/js/mathjax-setup.js"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script> <script async src="https://badge.dimensions.ai/badge.js"></script> <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "15a082c6b92e4e58ba7111f4e563ca91"}'></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/assets/al_img_tools/js/zoom.js"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
-    addBackToTop();
-  </script> <script type="module" src="/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/assets/al_search/js/search-setup.js"></script> <script>
-// get the ninja-keys element
-const ninja = document.querySelector('ninja-keys');
-
-// add the home and posts menu items
-ninja.data = [{
-    id: "nav-home",
-    title: "Home",
-    section: "Navigation",
-    handler: () => {
-      window.location.href = "/";
-    },
-  },{id: "nav-vision",
-          title: "Vision",
-          description: "How does the structure of a network affect what we can learn from it?",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/vision/";
-          },
-        },{id: "nav-research",
-          title: "Research",
-          description: "The questions behind my conference and workshop papers.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/projects/";
-          },
-        },{id: "nav-publications",
-          title: "Publications",
-          description: "Conference papers, workshop papers and selected presentations.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/publications/";
-          },
-        },{id: "nav-teaching",
-          title: "Teaching",
-          description: "Courses and teaching appointments at the University of Central Florida and IISER Kolkata.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/teaching/";
-          },
-        },{id: "nav-about",
-          title: "About",
-          description: "My background and why I chose academia.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/philosophy/";
-          },
-        },{id: "nav-cv",
-          title: "CV",
-          description: "Siddhi Kanta Mishra studies theoretical machine learning and the interpretability of AI models at the University of Central Florida.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/cv/";
-          },
-        },{id: "news-presented-work-on-combinatorial-gene-regulatory-inference-at-the-gen-and-mlgenx-workshops-at-iclr-2026",
-          title: 'Presented work on combinatorial gene-regulatory inference at the Gen² and MLGenX workshops at...',
-          description: "",
-          section: "News",},{id: "news-mocdiff-our-work-on-motif-constrained-discrete-diffusion-for-molecular-generation-accepted-to-the-icml-2026-workshop-on-generative-and-agentic-ai-for-biology",
-          title: 'MoCDiff, our work on motif-constrained discrete diffusion for molecular generation, accepted to the...',
-          description: "",
-          section: "News",},{id: "news-two-papers-accepted-at-the-learning-on-graphs-conference-log-2026-on-normalized-routing-limits-in-pruned-neural-networks-and-community-information-horizons-in-discrete-graph-diffusion-pmlr",
-          title: 'Two papers accepted at the Learning on Graphs Conference (LoG 2026) on normalized...',
-          description: "",
-          section: "News",},{id: "news-paper-which-communication-routes-help-a-gnn-a-graphon-theory-of-task-conditioned-edge-sensitivity-accepted-to-the-international-conference-on-learning-representations-iclr-2027",
-          title: 'Paper “Which Communication Routes Help a GNN? A Graphon Theory of Task-Conditioned Edge...',
-          description: "",
-          section: "News",},{id: "projects-normalized-routing-limits-for-pruned-neural-networks",
-          title: 'Normalized Routing Limits for Pruned Neural Networks',
-          description: "How does pruning affect the neural kernels of a wide network?",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/1_project/";
-            },},{id: "projects-community-information-horizons-in-discrete-graph-diffusion",
-          title: 'Community Information Horizons in Discrete Graph Diffusion',
-          description: "How much noise can we add before communities become hard to detect?",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/2_project/";
-            },},{id: "projects-which-communication-routes-help-a-gnn",
-          title: 'Which Communication Routes Help a GNN?',
-          description: "Can we tell whether strengthening a connection will help a GNN with a particular task?",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/3_project/";
-            },},{id: "projects-mocdiff-efficient-motif-constrained-discrete-diffusion",
-          title: 'MoCDiff: Efficient Motif-Constrained Discrete Diffusion',
-          description: "How can we generate valid molecules more efficiently with discrete diffusion?",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/4_project/";
-            },},{id: "projects-exact-set-discovery-in-gene-regulatory-networks",
-          title: 'Exact Set Discovery in Gene Regulatory Networks',
-          description: "Can we identify the full set of transcription factors that regulate a gene together?",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/5_project/";
-            },},{
-        id: 'social-scholar',
-        title: 'Google Scholar',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://scholar.google.com/citations?user=Rd2vryMAAAAJ", "_blank");
-        },
-      },{
-        id: 'social-github',
-        title: 'GitHub',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://github.com/skmnets", "_blank");
-        },
-      },{
-        id: 'social-email',
-        title: 'email',
-        section: 'Socials',
-        handler: () => {
-          window.open("mailto:%53%69%64%64%68%69%4B%61%6E%74%61.%4D%69%73%68%72%61@%75%63%66.%65%64%75", "_blank");
-        },
-      },{
-        id: 'social-openreview',
-        title: 'Openreview',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://openreview.net/profile?id=~Siddhi_Kanta_Mishra1", "_blank");
-        },
-      },{
-        id: 'social-linkedin',
-        title: 'LinkedIn',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://www.linkedin.com/in/siddhi-kanta-mishra-9b7487133", "_blank");
-        },
-      },{
-      id: 'light-theme',
-      title: 'Change theme to light',
-      description: 'Change the theme of the site to Light',
-      section: 'Theme',
-      handler: () => {
-        setThemeSetting("light");
-      },
-    },
-    {
-      id: 'dark-theme',
-      title: 'Change theme to dark',
-      description: 'Change the theme of the site to Dark',
-      section: 'Theme',
-      handler: () => {
-        setThemeSetting("dark");
-      },
-    },
-    {
-      id: 'system-theme',
-      title: 'Use system default theme',
-      description: 'Change the theme of the site to System Default',
-      section: 'Theme',
-      handler: () => {
-        setThemeSetting("system");
-      },
-    },];
-
-</script> <script src="/assets/al_search/js/shortcut-key.js"></script> </body> </html>
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>Exact Set Discovery in Gene Regulatory Networks · Siddhi Kanta Mishra</title> <meta name="description" content="Can we identify the full set of transcription factors that regulate a gene together?"> <link rel="canonical" href="https://skmnets.github.io/projects/5_project/"> <meta property="og:image" content="https://skmnets.github.io/assets/img/prof_pic.png"> <link rel="stylesheet" href="/assets/css/home.css"> <script>
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem("skm-theme") || "";
+      } catch {}
+    </script> </head> <body> <a class="skip" href="#content">Skip to content</a> <header> <div class="wrap bar"> <a class="brand" href="/" aria-label="Siddhi Kanta Mishra home"> <svg width="39" height="39" viewbox="0 0 42 42" aria-hidden="true"> <path d="M6 13 23 4 36 16 29 36 9 32Z M6 13 29 36 23 4 9 32 36 16Z" stroke="currentColor" stroke-width="1.5" fill="none"></path> <g fill="currentColor"> <circle cx="6" cy="13" r="4"></circle> <circle cx="23" cy="4" r="4"></circle> <circle cx="36" cy="16" r="4"></circle> <circle cx="29" cy="36" r="4"></circle> <circle cx="9" cy="32" r="4"></circle> </g> </svg> SKM </a> <button id="menu" type="button" aria-label="Toggle navigation" aria-controls="navigation" aria-expanded="false">☰</button> <nav id="navigation" aria-label="Main"> <a href="/" aria-current="false">Home</a> <a href="/projects/" aria-current="false">Research</a> <a href="/publications/" aria-current="false">Publications</a> <a href="/teaching/" aria-current="false">Teaching</a> <a href="/about/" aria-current="false">About</a> <a href="/cv/" aria-current="false">CV</a> </nav> <button id="theme" aria-label="Toggle dark mode" title="Toggle dark mode"> <svg width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"> <path d="M21 14A9.2 9.2 0 0 1 10 3 9.3 9.3 0 1 0 21 14Z"></path> </svg> </button> </div> </header> <main class="wrap inner" id="content"> <h1 class="page-title">Exact Set Discovery in Gene Regulatory Networks</h1> <p><img src="/assets/img/papers/regulator-sets.svg" alt="Schematic illustration of the paper" class="project-figure"></p> <p>A model that predicts individual regulatory links can miss how transcription factors act together. We first shortlisted candidate regulators for each target gene and then scored sets of candidates.</p> <p>We tested how often the model recovered the entire set on the SERGIO benchmark. For sets of three regulators, exact recovery improved from 22.2% to 34.2% when we accounted for interactions within the set.</p> <p>Presented across workshops at <strong>ICLR 2026</strong> (<em>Gen²</em> and <em>MLGenX</em>).</p> </main> <footer class="wrap"> <span>University of Central Florida · Orlando, FL · Updated December 2026</span><a href="mailto:SiddhiKanta.Mishra@ucf.edu">Email</a><a href="#content">Back to top ↑</a> </footer> <script>
+      const menu = document.getElementById("menu");
+      menu.onclick = () => {
+        const open = menu.getAttribute("aria-expanded") === "true";
+        menu.setAttribute("aria-expanded", String(!open));
+        document.getElementById("navigation").classList.toggle("open", !open);
+      };
+      const toggle = document.getElementById("theme");
+      toggle.onclick = () => {
+        const root = document.documentElement;
+        const dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+        root.dataset.theme = dark ? "light" : "dark";
+        try {
+          localStorage.setItem("skm-theme", root.dataset.theme);
+        } catch {}
+      };
+    </script> </body> </html>

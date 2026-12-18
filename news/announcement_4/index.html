@@ -1,0 +1,21 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>LoG 2026 · Siddhi Kanta Mishra</title> <meta name="description" content=""> <link rel="canonical" href="https://skmnets.github.io/news/announcement_4/"> <meta property="og:image" content="https://skmnets.github.io/assets/img/prof_pic.png"> <link rel="stylesheet" href="/assets/css/home.css"> <script>
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem("skm-theme") || "";
+      } catch {}
+    </script> </head> <body> <a class="skip" href="#content">Skip to content</a> <header> <div class="wrap bar"> <a class="brand" href="/" aria-label="Siddhi Kanta Mishra home"> <svg width="39" height="39" viewbox="0 0 42 42" aria-hidden="true"> <path d="M6 13 23 4 36 16 29 36 9 32Z M6 13 29 36 23 4 9 32 36 16Z" stroke="currentColor" stroke-width="1.5" fill="none"></path> <g fill="currentColor"> <circle cx="6" cy="13" r="4"></circle> <circle cx="23" cy="4" r="4"></circle> <circle cx="36" cy="16" r="4"></circle> <circle cx="29" cy="36" r="4"></circle> <circle cx="9" cy="32" r="4"></circle> </g> </svg> SKM </a> <button id="menu" type="button" aria-label="Toggle navigation" aria-controls="navigation" aria-expanded="false">☰</button> <nav id="navigation" aria-label="Main"> <a href="/" aria-current="false">Home</a> <a href="/projects/" aria-current="false">Research</a> <a href="/publications/" aria-current="false">Publications</a> <a href="/teaching/" aria-current="false">Teaching</a> <a href="/about/" aria-current="false">About</a> <a href="/cv/" aria-current="false">CV</a> </nav> <button id="theme" aria-label="Toggle dark mode" title="Toggle dark mode"> <svg width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"> <path d="M21 14A9.2 9.2 0 0 1 10 3 9.3 9.3 0 1 0 21 14Z"></path> </svg> </button> </div> </header> <main class="wrap inner" id="content"> <h1 class="page-title">LoG 2026</h1> <p>Presented two papers at the <strong>Learning on Graphs Conference (LoG 2026)</strong> in Boston.</p> </main> <footer class="wrap"> <span>University of Central Florida · Orlando, FL · Updated December 2026</span><a href="mailto:SiddhiKanta.Mishra@ucf.edu">Email</a><a href="#content">Back to top ↑</a> </footer> <script>
+      const menu = document.getElementById("menu");
+      menu.onclick = () => {
+        const open = menu.getAttribute("aria-expanded") === "true";
+        menu.setAttribute("aria-expanded", String(!open));
+        document.getElementById("navigation").classList.toggle("open", !open);
+      };
+      const toggle = document.getElementById("theme");
+      toggle.onclick = () => {
+        const root = document.documentElement;
+        const dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+        root.dataset.theme = dark ? "light" : "dark";
+        try {
+          localStorage.setItem("skm-theme", root.dataset.theme);
+        } catch {}
+      };
+    </script> </body> </html>

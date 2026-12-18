@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="288" viewBox="0 0 480 288" role="img" stroke-linejoin="round" stroke-linecap="round"><title>MoCDiff: Efficient Motif-Constrained Discrete Diffusion for Molecule Generation</title><desc>Masked molecular fragments resolving into a connected ring structure.</desc>
+<defs><linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f3f8f7"/><stop offset="1" stop-color="#e2efef"/></linearGradient></defs><rect width="480" height="288" rx="18" fill="url(#paper)"/>
+<circle cx="62.47" cy="196.01" r="5" fill="#50b9ac" stroke="none" stroke-width="0"/>
+<circle cx="37.92" cy="142.35" r="3" fill="#50b9ac" stroke="none" stroke-width="0"/>
+<rect x="169.2" y="184.8" width="8.0" height="8.0" rx="2" fill="#90b4bd"/>
+<circle cx="93.12" cy="84.02" r="5" fill="#bde4dc" stroke="none" stroke-width="0"/>
+<circle cx="93.24" cy="198.26" r="5" fill="#bde4dc" stroke="none" stroke-width="0"/>
+<rect x="58.0" y="111.3" width="8.0" height="8.0" rx="2" fill="#50b9ac"/>
+<circle cx="98.34" cy="203.77" r="4" fill="#bde4dc" stroke="none" stroke-width="0"/>
+<circle cx="120.71" cy="68.35" r="3" fill="#50b9ac" stroke="none" stroke-width="0"/>
+<rect x="52.2" y="217.2" width="8.0" height="8.0" rx="2" fill="#007f7e"/>
+<circle cx="143.4" cy="100.87" r="8" fill="#bde4dc" stroke="none" stroke-width="0"/>
+<circle cx="95.35" cy="71.79" r="8" fill="#007f7e" stroke="none" stroke-width="0"/>
+<rect x="153.7" y="87.0" width="6.4" height="6.4" rx="2" fill="#bde4dc"/>
+<circle cx="67.09" cy="66.27" r="5" fill="#90b4bd" stroke="none" stroke-width="0"/>
+<circle cx="109.29" cy="202.95" r="4" fill="#bde4dc" stroke="none" stroke-width="0"/>
+<circle cx="49.15" cy="189.74" r="3" fill="#bde4dc" stroke="none" stroke-width="0"/>
+<circle cx="56.79" cy="195.04" r="5" fill="#bde4dc" stroke="none" stroke-width="0"/>
+<circle cx="121.27" cy="90.62" r="3" fill="#007f7e" stroke="none" stroke-width="0"/>
+<circle cx="98.17" cy="88.38" r="4" fill="#50b9ac" stroke="none" stroke-width="0"/>
+<rect x="101.7" y="118.7" width="9.600000000000001" height="9.600000000000001" rx="2" fill="#50b9ac"/>
+<circle cx="33.72" cy="179.29" r="5" fill="#007f7e" stroke="none" stroke-width="0"/>
+<circle cx="67.7" cy="104.45" r="6" fill="#50b9ac" stroke="none" stroke-width="0"/>
+<rect x="88.9" y="205.3" width="6.4" height="6.4" rx="2" fill="#007f7e"/>
+<circle cx="103.06" cy="88.52" r="6" fill="#90b4bd" stroke="none" stroke-width="0"/>
+<rect x="95.7" y="71.8" width="8.0" height="8.0" rx="2" fill="#90b4bd"/>
+<circle cx="54.74" cy="161.96" r="6" fill="#50b9ac" stroke="none" stroke-width="0"/>
+<rect x="82.1" y="104.0" width="9.600000000000001" height="9.600000000000001" rx="2" fill="#bde4dc"/>
+<circle cx="79.96" cy="147.26" r="8" fill="#50b9ac" stroke="none" stroke-width="0"/>
+<circle cx="138.77" cy="114.63" r="3" fill="#50b9ac" stroke="none" stroke-width="0"/>
+<path d="M112 144h55m-11-10 11 10-11 10" fill="none" stroke="#204c65" stroke-width="4" />
+<path d="M253 91 298.03 117 298.03 169 253 195 207.97 169 207.97 117Z" fill="none" stroke="#007f7e" stroke-width="7" />
+<path d="M343.07 91 388.1 117 388.1 169 343.07 195 298.03 169 298.03 117Z" fill="none" stroke="#122f48" stroke-width="7" />
+<circle cx="253" cy="143" r="29.120000000000005" fill="none" stroke="#007f7e" stroke-width="4.5"/>
+<path d="M207.97 169 165.33 196.04" fill="none" stroke="#007f7e" stroke-width="6" />
+<circle cx="165.33" cy="196.04" r="11" fill="#007f7e" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M253 91 253 39" fill="none" stroke="#007f7e" stroke-width="6" />
+<circle cx="253" cy="39" r="11" fill="#007f7e" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M388.1 117 430.22 92.56" fill="none" stroke="#122f48" stroke-width="6" />
+<circle cx="430.22" cy="92.56" r="12" fill="#e26948" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M343.07 195 343.07 240.76" fill="none" stroke="#122f48" stroke-width="6" />
+<circle cx="343.07" cy="240.76" r="12" fill="#e26948" stroke="#ffffff" stroke-width="2.5"/>
+<circle cx="253" cy="91" r="7.5" fill="#122f48" stroke="#ffffff" stroke-width="2.5"/>
+<circle cx="298.03" cy="117" r="7.5" fill="#122f48" stroke="#ffffff" stroke-width="2.5"/>
+<circle cx="298.03" cy="169" r="7.5" fill="#122f48" stroke="#ffffff" stroke-width="2.5"/>
+<circle cx="253" cy="195" r="7.5" fill="#122f48" stroke="#ffffff" stroke-width="2.5"/>
+<circle cx="207.97" cy="169" r="7.5" fill="#122f48" stroke="#ffffff" stroke-width="2.5"/>
+<circle cx="207.97" cy="117" r="7.5" fill="#122f48" stroke="#ffffff" stroke-width="2.5"/>
+<circle cx="343.07" cy="91" r="7.5" fill="#122f48" stroke="#ffffff" stroke-width="2.5"/>
+<circle cx="388.1" cy="117" r="7.5" fill="#122f48" stroke="#ffffff" stroke-width="2.5"/>
+<circle cx="388.1" cy="169" r="7.5" fill="#122f48" stroke="#ffffff" stroke-width="2.5"/>
+<circle cx="343.07" cy="195" r="7.5" fill="#122f48" stroke="#ffffff" stroke-width="2.5"/>
+</svg>
