@@ -1,28 +1,61 @@
 ---
-layout: page
-permalink: /publications/
+layout: skm
 title: Publications
-description: Conference papers, workshop papers and selected presentations.
+permalink: /publications/
+description: "Conference papers, workshop papers and presentations."
 nav: true
-nav_order: 3
+nav_order: 2
 ---
 
-<link rel="stylesheet" href="/assets/css/scholar.css">
-
-<!-- _pages/publications.md -->
-
-<!-- Bibsearch Feature -->
-{% include bib_search.liquid %}
-
-<div class="publications">
-
-<h2 class="category">Conference Papers</h2>
-{% bibliography --group_by none --query @*[category=conference] %}
-
-<h2 class="category">Workshop Papers</h2>
-{% bibliography --group_by none --query @*[category=workshop] %}
-
-<h2 class="category">Selected Talks and Presentations</h2>
-{% bibliography --group_by none --query @*[category=talk] %}
-
-</div>
+<section class="pub-group"><h2>Conference papers</h2>
+<article><img loading="lazy" src="/assets/img/papers/edge-sensitivity.svg" alt="Conceptual illustration for Which Communication Routes Help a GNN? A Graphon Theory of Task-Conditioned Edge Sensitivity" width="240" height="144"><div><div class="tag">ICLR 2027</div><h3><a href="https://openreview.net/forum?id=Tea9ZCePz6">Which Communication Routes Help a GNN? A Graphon Theory of Task-Conditioned Edge Sensitivity</a></h3><div class="authors"><strong>Siddhi Kanta Mishra</strong>, Ivan Garibay</div><p class="venue">International Conference on Learning Representations (ICLR) · 2027</p><div class="paper-links"><a href="https://openreview.net/forum?id=Tea9ZCePz6">Paper</a> <a href="/projects/3_project/">Project</a></div><details><summary>Abstract</summary><p>Graph neural networks succeed by moving information across edges, but which communication routes are actually useful for a given task? We develop a signed, task-conditioned edge score that describes whether strengthening or weakening a route locally improves a downstream objective. The score couples the forward representation difference exchanged across a route with an activation-gated backward adjoint sensitivity, allowing useful heterophilous as well as homophilous communication. Graph limits provide a common population coordinate system for comparing these sensitivities across graph resolutions. For nonlinear residual message passing with symmetric mean-normalized difference aggregation, we derive the exact forward–backward formula and prove finite-horizon consistency of topology learning. On METR-LA, lifted scores from independently trained smaller models guide useful topology interventions on a larger frozen predictor.</p></details><details><summary>BibTeX</summary><button type="button" class="copy" onclick="navigator.clipboard.writeText(this.nextElementSibling.textContent).then(()=>this.textContent='Copied')">Copy BibTeX</button><pre>@inproceedings{mishra2027which,
+  title={Which Communication Routes Help a GNN? A Graphon Theory of Task-Conditioned Edge Sensitivity},
+  author={Mishra, Siddhi Kanta and Garibay, Ivan},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2027},
+  url={https://openreview.net/forum?id=Tea9ZCePz6},
+}</pre></details></div></article>
+<article><img loading="lazy" src="/assets/img/papers/pruned-kernels.svg" alt="Conceptual illustration for Normalized Routing Limits for Pruned Neural Networks: NNGP and NTK across Density Regimes" width="240" height="144"><div><div class="tag">LoG 2026</div><h3><a href="https://openreview.net/forum?id=d1N55tbyIt">Normalized Routing Limits for Pruned Neural Networks: NNGP and NTK across Density Regimes</a></h3><div class="authors"><strong>Siddhi Kanta Mishra</strong>, Ivan Garibay</div><p class="venue">Learning on Graphs Conference (LoG) · 2026</p><div class="paper-links"><a href="https://openreview.net/forum?id=d1N55tbyIt">Paper</a> <a href="/projects/1_project/">Project</a></div><details><summary>Abstract</summary><p>A binary pruning mask encodes which synaptic connections are retained or removed in a neural network and can be viewed as the biadjacency matrix of a directed bipartite graph. When retained density vanishes, its raw step graphon collapses in L¹, even though each neuron may still aggregate a growing, structured neighborhood. We show that under local retained-fan-in scaling, the network instead sees the row-Markov routing operator P = D⁻¹M, which records the relative allocation of retained inputs. For two-hidden-layer networks with independent row-constrained block masks and growing minimum fan-in, we derive deterministic finite-dimensional NNGP covariance and initialization-time NTK limits across fixed- and vanishing-density regimes, prove density invariance, identify block-mass adjoints governing backward sensitivity, and resolve forward–backward weight reuse via Gaussian-conditioning decoupling.</p></details><details><summary>BibTeX</summary><button type="button" class="copy" onclick="navigator.clipboard.writeText(this.nextElementSibling.textContent).then(()=>this.textContent='Copied')">Copy BibTeX</button><pre>@inproceedings{mishra2026normalized,
+  title={Normalized Routing Limits for Pruned Neural Networks: NNGP and NTK across Density Regimes},
+  author={Mishra, Siddhi Kanta and Garibay, Ivan},
+  booktitle={Learning on Graphs Conference (LoG)},
+  series={Proceedings of Machine Learning Research (PMLR)},
+  url={https://openreview.net/forum?id=d1N55tbyIt},
+  year={2026},
+}</pre></details></div></article>
+<article><img loading="lazy" src="/assets/img/papers/graph-diffusion.svg" alt="Conceptual illustration for Community Information Horizons in Discrete Graph Diffusion: A Graphon Analysis" width="240" height="144"><div><div class="tag">LoG 2026</div><h3><a href="https://openreview.net/forum?id=JfFK82bxG1">Community Information Horizons in Discrete Graph Diffusion: A Graphon Analysis</a></h3><div class="authors"><strong>Siddhi Kanta Mishra</strong>, Ivan Garibay</div><p class="venue">Learning on Graphs Conference (LoG) · 2026</p><div class="paper-links"><a href="https://openreview.net/forum?id=JfFK82bxG1">Paper</a> <a href="/projects/2_project/">Project</a></div><details><summary>Abstract</summary><p>At what noise level does a corrupted graph stop identifying the structure that generated it? We show that the answer depends on graph size, not diffusion time alone. Under binary edge refresh, every dense probability graphon follows the exact population trajectory Wₜ = ρ + ᾱₜ(W₀ - ρ). To determine when a finite graph can still resolve the contracted structure, we specialize to stochastic block graphons and define the size-aware structural signal-to-noise ratio zₜ. This separates three recovery regimes: weak detection begins at zₜ = 1, consistency requires zₜ → ∞, and exact recovery occurs at zₜ² ≍ log n. Reverse diffusion paths expose an alignment switch: crossing the source-information horizon causes reverse chains to lose alignment with the specific source partition while synthesizing fresh, coherent population-level community modes.</p></details><details><summary>BibTeX</summary><button type="button" class="copy" onclick="navigator.clipboard.writeText(this.nextElementSibling.textContent).then(()=>this.textContent='Copied')">Copy BibTeX</button><pre>@inproceedings{mishra2026community,
+  title={Community Information Horizons in Discrete Graph Diffusion: A Graphon Analysis},
+  author={Mishra, Siddhi Kanta and Garibay, Ivan},
+  booktitle={Learning on Graphs Conference (LoG)},
+  series={Proceedings of Machine Learning Research (PMLR)},
+  url={https://openreview.net/forum?id=JfFK82bxG1},
+  year={2026},
+}</pre></details></div></article>
+</section><section class="pub-group"><h2>Workshop papers</h2>
+<article><img loading="lazy" src="/assets/img/papers/mocdiff.svg" alt="Conceptual illustration for MoCDiff: Efficient Motif-Constrained Discrete Diffusion for Molecule Generation" width="240" height="144"><div><div class="tag">ICMLW 2026</div><h3><a href="/projects/4_project/">MoCDiff: Efficient Motif-Constrained Discrete Diffusion for Molecule Generation</a></h3><div class="authors">Tasfia Nuzhat Ornee, Mohammad Jahid Ibna Basher, <strong>Siddhi Kanta Mishra</strong>, Ozlem Garibay, Ivan Garibay, Niloofar Yousefi</div><p class="venue">ICML 2026 Workshop on Generative and Agentic AI for Biology · 2026</p><div class="paper-links"> <a href="/projects/4_project/">Project</a></div><details><summary>Abstract</summary><p>Molecular graph generation requires models that capture chemical structure while producing valid, diverse, and novel molecules within practical sampling budgets. We present MoCDiff, a Motif-Constrained masked Discrete Diffusion framework built on two complementary components: mSENT, a motif-aware graph-to-sequence tokenizer that biases graph traversal toward chemically coherent substructures while preserving exact graph decodability, and an optimized constrained sampler with inexact ALM updates, conditionally adaptive penalties, and lazy enforcement. On QM9, mSENT raises validity from 85.3% to 90.5% and uniqueness from 75.0% to 97.7% over standard SENT, while achieving a 1.62× speedup and 1.7× higher accepted-sample throughput over baseline CDD.</p></details><details><summary>BibTeX</summary><button type="button" class="copy" onclick="navigator.clipboard.writeText(this.nextElementSibling.textContent).then(()=>this.textContent='Copied')">Copy BibTeX</button><pre>@inproceedings{ornee2026mocdiff,
+  title={MoCDiff: Efficient Motif-Constrained Discrete Diffusion for Molecule Generation},
+  author={Ornee, Tasfia Nuzhat and Basher, Mohammad Jahid Ibna and Mishra, Siddhi Kanta and Garibay, Ozlem and Garibay, Ivan and Yousefi, Niloofar},
+  booktitle={ICML 2026 Workshop on Generative and Agentic AI for Biology},
+  year={2026},
+}</pre></details></div></article>
+<article><img loading="lazy" src="/assets/img/papers/regulator-sets.svg" alt="Conceptual illustration for Beyond Edge Prediction: Residual Set Modeling for Combinatorial Gene Regulation" width="240" height="144"><div><div class="tag">ICLRW 2026</div><h3><a href="/projects/5_project/">Beyond Edge Prediction: Residual Set Modeling for Combinatorial Gene Regulation</a></h3><div class="authors">Maryam Rahimimovassagh, <strong>Siddhi Kanta Mishra</strong>, Ivan Garibay, Niloofar Yousefi</div><p class="venue">Gen² Workshop at ICLR 2026 · 2026</p><div class="paper-links"> <a href="/projects/5_project/">Project</a></div><details><summary>Abstract</summary><p>A two-stage residual-set framework for exact combinatorial regulator recovery, reframing gene regulation as regulator-set discovery rather than pairwise edge prediction from sparse single-cell RNA-seq data.</p></details><details><summary>BibTeX</summary><button type="button" class="copy" onclick="navigator.clipboard.writeText(this.nextElementSibling.textContent).then(()=>this.textContent='Copied')">Copy BibTeX</button><pre>@inproceedings{rahimimovassagh2026beyond,
+  title={Beyond Edge Prediction: Residual Set Modeling for Combinatorial Gene Regulation},
+  author={Rahimimovassagh, Maryam and Mishra, Siddhi Kanta and Garibay, Ivan and Yousefi, Niloofar},
+  booktitle={Gen² Workshop at ICLR 2026},
+  year={2026},
+}</pre></details></div></article>
+<article><img loading="lazy" src="/assets/img/papers/regulatory-logic.svg" alt="Conceptual illustration for From Edge Detection to Regulatory Logic Discovery: Residual Set Models for Exact Regulator Recovery in Gene Regulatory Networks" width="240" height="144"><div><div class="tag">ICLRW 2026</div><h3><a href="/projects/5_project/">From Edge Detection to Regulatory Logic Discovery: Residual Set Models for Exact Regulator Recovery in Gene Regulatory Networks</a></h3><div class="authors"><strong>Siddhi Kanta Mishra</strong>, Maryam Rahimimovassagh, Niloofar Yousefi, Ivan Garibay</div><p class="venue">ICLR Machine Learning for Genomics Explorations (MLGenX) Workshop · 2026</p><div class="paper-links"> <a href="/projects/5_project/">Project</a></div><details><summary>Abstract</summary><p>Explores residual set models for exact regulator recovery in gene regulatory networks, moving beyond pairwise edge detection towards regulatory logic discovery.</p></details><details><summary>BibTeX</summary><button type="button" class="copy" onclick="navigator.clipboard.writeText(this.nextElementSibling.textContent).then(()=>this.textContent='Copied')">Copy BibTeX</button><pre>@inproceedings{mishra2026from,
+  title={From Edge Detection to Regulatory Logic Discovery: Residual Set Models for Exact Regulator Recovery in Gene Regulatory Networks},
+  author={Mishra, Siddhi Kanta and Rahimimovassagh, Maryam and Yousefi, Niloofar and Garibay, Ivan},
+  booktitle={ICLR Machine Learning for Genomics Explorations (MLGenX) Workshop},
+  year={2026},
+}</pre></details></div></article>
+</section><section class="pub-group"><h2>Talks and presentations</h2>
+<article><img loading="lazy" src="/assets/img/papers/graphons-to-graphlets.svg" alt="Conceptual illustration for From Graphons to Graphlets: A Graph-Limit Lens on Sparse Neural Connectivity and Training" width="240" height="144"><div><div class="tag">NetSci 2026</div><h3><a href="https://network-science-ai.github.io/index.html">From Graphons to Graphlets: A Graph-Limit Lens on Sparse Neural Connectivity and Training</a></h3><div class="authors"><strong>Siddhi Kanta Mishra</strong>, Ivan Garibay</div><p class="venue">Network Science Informs AI (NSIA) Satellite, NetSci 2026 · 2026</p><div class="paper-links"><a href="https://network-science-ai.github.io/index.html">Event</a> </div><details><summary>Abstract</summary><p>In this talk, we discussed how sparse connectivity affects training in neural networks. We later developed this work into our LoG 2026 paper on normalised routing limits.</p></details><details><summary>BibTeX</summary><button type="button" class="copy" onclick="navigator.clipboard.writeText(this.nextElementSibling.textContent).then(()=>this.textContent='Copied')">Copy BibTeX</button><pre>@inproceedings{mishra2026graphons,
+  title={From Graphons to Graphlets: A Graph-Limit Lens on Sparse Neural Connectivity and Training},
+  author={Mishra, Siddhi Kanta and Garibay, Ivan},
+  booktitle={Network Science Informs AI (NSIA) Satellite, NetSci 2026},
+  year={2026},
+  url={https://network-science-ai.github.io/index.html},
+}</pre></details></div></article>
+</section><p>LoG 2026 — two poster presentations in Boston. ICLR 2026 — Gen² and MLGenX workshop presentations.</p>

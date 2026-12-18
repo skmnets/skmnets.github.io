@@ -1,0 +1,79 @@
+---
+layout: null
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>{% if page.title != "Home" %}{{ page.title }} · {% endif %}Siddhi Kanta Mishra</title>
+    <meta name="description" content="{{ page.description }}" />
+    <link rel="canonical" href="{{ page.url | absolute_url }}" />
+    <meta property="og:image" content="{{ '/assets/img/prof_pic.png' | absolute_url }}" />
+    <link rel="stylesheet" href="/assets/css/home.css" />
+    <script>
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem("skm-theme") || "";
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="/" aria-label="Siddhi Kanta Mishra home">
+          <svg width="39" height="39" viewBox="0 0 42 42" aria-hidden="true">
+            <path d="M6 13 23 4 36 16 29 36 9 32Z M6 13 29 36 23 4 9 32 36 16Z" stroke="currentColor" stroke-width="1.5" fill="none" />
+            <g fill="currentColor">
+              <circle cx="6" cy="13" r="4" />
+              <circle cx="23" cy="4" r="4" />
+              <circle cx="36" cy="16" r="4" />
+              <circle cx="29" cy="36" r="4" />
+              <circle cx="9" cy="32" r="4" />
+            </g>
+          </svg>
+          SKM
+        </a>
+        <button id="menu" type="button" aria-label="Toggle navigation" aria-controls="navigation" aria-expanded="false">☰</button>
+        <nav id="navigation" aria-label="Main">
+          {% assign navs = "Home|/;Research|/projects/;Publications|/publications/;Teaching|/teaching/;About|/about/;CV|/cv/" | split: ";" %} {% for
+          entry in navs %} {% assign parts = entry | split: "|" %}
+          <a href="{{ parts[1] }}" aria-current="{% if parts[1] == page.url %}page{% else %}false{% endif %}">{{ parts[0] }}</a>
+          {% endfor %}
+        </nav>
+        <button id="theme" aria-label="Toggle dark mode" title="Toggle dark mode">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M21 14A9.2 9.2 0 0 1 10 3 9.3 9.3 0 1 0 21 14Z" />
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main class="wrap{% unless page.title == 'Home' %} inner{% endunless %}" id="content">
+      {% unless page.title == 'Home' %}
+      <h1 class="page-title">{{ page.title }}</h1>
+      {% endunless %} {{ content }}
+    </main>
+    <footer class="wrap">
+      <span>University of Central Florida · Orlando, FL · Updated December 2026</span><a href="mailto:SiddhiKanta.Mishra@ucf.edu">Email</a
+      ><a href="#content">Back to top ↑</a>
+    </footer>
+    <script>
+      const menu = document.getElementById("menu");
+      menu.onclick = () => {
+        const open = menu.getAttribute("aria-expanded") === "true";
+        menu.setAttribute("aria-expanded", String(!open));
+        document.getElementById("navigation").classList.toggle("open", !open);
+      };
+      const toggle = document.getElementById("theme");
+      toggle.onclick = () => {
+        const root = document.documentElement;
+        const dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+        root.dataset.theme = dark ? "light" : "dark";
+        try {
+          localStorage.setItem("skm-theme", root.dataset.theme);
+        } catch {}
+      };
+    </script>
+  </body>
+</html>

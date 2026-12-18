@@ -103,7 +103,7 @@ button {
   font-weight: 500;
   font-size: 15px;
 }
-nav a[aria-current] {
+nav a[aria-current="page"] {
   color: var(--accent);
   text-decoration: underline;
   text-underline-offset: 9px;
@@ -369,4 +369,146 @@ footer.wrap {
     display: grid;
     grid-template-columns: auto auto 1fr;
   }
+}
+#menu {
+  display: none;
+}
+.inner {
+  min-height: 70vh;
+  padding: 44px 0 60px;
+  max-width: 860px;
+  display: flow-root;
+}
+.inner .page-title {
+  font-size: clamp(36px, 5vw, 52px);
+  margin: 0 0 30px;
+}
+.inner h2 {
+  font-size: 29px;
+  margin: 40px 0 15px;
+}
+.inner h3 {
+  font-size: 22px;
+  margin: 20px 0 9px;
+}
+.inner .pub-group h3 {
+  margin: 5px 0;
+}
+.inner .pub-group {
+  padding: 0;
+  border: 0;
+}
+.inner .pub-group article {
+  grid-template-columns: 24% 1fr;
+  align-items: start;
+}
+.inner .pub-group article img {
+  border-radius: 7px;
+}
+.inner .pub-group .venue {
+  font-size: 14px;
+}
+.paper-links {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+details {
+  font-size: 14px;
+  margin-top: 9px;
+}
+summary {
+  cursor: pointer;
+  color: var(--accent);
+}
+pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  padding: 14px;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+}
+button.copy {
+  font-size: 13px;
+  width: auto;
+  border-radius: 5px;
+  padding: 4px 10px;
+  margin-top: 8px;
+}
+.inner table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 15px;
+  margin: 18px 0;
+}
+.inner td,
+.inner th {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid var(--rule);
+}
+.research-figure {
+  float: right;
+  width: 36%;
+  max-width: 280px;
+  margin: 0 0 14px 25px;
+  border-radius: 8px;
+}
+.inner h2 {
+  clear: both;
+}
+.project-figure {
+  width: min(100%, 480px);
+  display: block;
+  margin: 12px auto 28px;
+}
+.bio-photo {
+  float: right;
+  width: 33%;
+  margin: 0 0 20px 25px;
+}
+.bio-photo img {
+  width: 100%;
+  border-radius: 7px;
+}
+.download {
+  display: inline-block;
+  padding: 6px 12px;
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+  font-weight: 600;
+}
+@media (max-width: 800px) {
+  #menu {
+    display: grid;
+    place-items: center;
+  }
+  #navigation {
+    display: none;
+  }
+  #navigation.open {
+    display: flex;
+  }
+}
+@media (max-width: 560px) {
+  .inner {
+    padding-top: 26px;
+  }
+  .inner .pub-group article {
+    display: block;
+  }
+  .inner .pub-group article img {
+    width: 200px;
+  }
+  .research-figure,
+  .bio-photo {
+    float: none;
+    width: 100%;
+    max-width: 330px;
+    margin: 0 0 15px;
+  }
+}
+.project-figure {
+  width: 100%;
+  max-width: none;
 }

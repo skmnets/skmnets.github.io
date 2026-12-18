@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 288" width="480" height="288" role="img" stroke-linejoin="round" stroke-linecap="round"><title>Normalized Routing Limits for Pruned Neural Networks: NNGP and NTK across Density Regimes</title><desc>Two bipartite masks each have eight edges and two inputs per target. The source blocks contribute in different proportions.</desc>
+<rect x="0" y="0" width="480" height="288" rx="16" fill="#f6f9fd" stroke="none" stroke-width="0"/>
+<text x="123" y="42" fill="#142e48" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" font-style="normal" font-weight="600">Routing A</text>
+<path d="M49.00 68.00L194.00 82.00" stroke="#1268c7" stroke-width="4.2" fill="none"/>
+<path d="M49.00 68.00L194.00 125.00" stroke="#1268c7" stroke-width="4.2" fill="none"/>
+<path d="M49.00 102.00L194.00 82.00" stroke="#1268c7" stroke-width="4.2" fill="none"/>
+<path d="M49.00 102.00L194.00 194.00" stroke="#1268c7" stroke-width="4.2" fill="none"/>
+<path d="M49.00 136.00L194.00 125.00" stroke="#1268c7" stroke-width="4.2" fill="none"/>
+<path d="M49.00 136.00L194.00 237.00" stroke="#1268c7" stroke-width="4.2" fill="none"/>
+<path d="M49.00 182.00L194.00 194.00" stroke="#ed742e" stroke-width="4.2" fill="none"/>
+<path d="M49.00 216.00L194.00 237.00" stroke="#ed742e" stroke-width="4.2" fill="none"/>
+<circle cx="49.00" cy="68.00" r="11.7" fill="#9acbff" stroke="#1268c7" stroke-width="2.6"/>
+<circle cx="49.00" cy="102.00" r="11.7" fill="#9acbff" stroke="#1268c7" stroke-width="2.6"/>
+<circle cx="49.00" cy="136.00" r="11.7" fill="#9acbff" stroke="#1268c7" stroke-width="2.6"/>
+<circle cx="49.00" cy="182.00" r="11.7" fill="#ffbc84" stroke="#ed742e" stroke-width="2.6"/>
+<circle cx="49.00" cy="216.00" r="11.7" fill="#ffbc84" stroke="#ed742e" stroke-width="2.6"/>
+<circle cx="49.00" cy="250.00" r="11.7" fill="#ffbc84" stroke="#ed742e" stroke-width="2.6"/>
+<circle cx="194.00" cy="82.00" r="12.5" fill="#e6edf4" stroke="#142e48" stroke-width="2.4"/>
+<circle cx="194.00" cy="125.00" r="12.5" fill="#e6edf4" stroke="#142e48" stroke-width="2.4"/>
+<circle cx="194.00" cy="194.00" r="12.5" fill="#e6edf4" stroke="#142e48" stroke-width="2.4"/>
+<circle cx="194.00" cy="237.00" r="12.5" fill="#e6edf4" stroke="#142e48" stroke-width="2.4"/>
+<path d="M29 55h-7v94h7" stroke="#1268c7" stroke-width="2.3" fill="none"/>
+<path d="M29 169h-7v94h7" stroke="#ed742e" stroke-width="2.3" fill="none"/>
+<text x="358" y="42" fill="#142e48" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" font-style="normal" font-weight="600">Routing B</text>
+<path d="M284.00 68.00L429.00 82.00" stroke="#1268c7" stroke-width="4.2" fill="none"/>
+<path d="M284.00 102.00L429.00 194.00" stroke="#1268c7" stroke-width="4.2" fill="none"/>
+<path d="M284.00 182.00L429.00 82.00" stroke="#ed742e" stroke-width="4.2" fill="none"/>
+<path d="M284.00 182.00L429.00 125.00" stroke="#ed742e" stroke-width="4.2" fill="none"/>
+<path d="M284.00 216.00L429.00 125.00" stroke="#ed742e" stroke-width="4.2" fill="none"/>
+<path d="M284.00 216.00L429.00 237.00" stroke="#ed742e" stroke-width="4.2" fill="none"/>
+<path d="M284.00 250.00L429.00 194.00" stroke="#ed742e" stroke-width="4.2" fill="none"/>
+<path d="M284.00 250.00L429.00 237.00" stroke="#ed742e" stroke-width="4.2" fill="none"/>
+<circle cx="284.00" cy="68.00" r="11.7" fill="#9acbff" stroke="#1268c7" stroke-width="2.6"/>
+<circle cx="284.00" cy="102.00" r="11.7" fill="#9acbff" stroke="#1268c7" stroke-width="2.6"/>
+<circle cx="284.00" cy="136.00" r="11.7" fill="#9acbff" stroke="#1268c7" stroke-width="2.6"/>
+<circle cx="284.00" cy="182.00" r="11.7" fill="#ffbc84" stroke="#ed742e" stroke-width="2.6"/>
+<circle cx="284.00" cy="216.00" r="11.7" fill="#ffbc84" stroke="#ed742e" stroke-width="2.6"/>
+<circle cx="284.00" cy="250.00" r="11.7" fill="#ffbc84" stroke="#ed742e" stroke-width="2.6"/>
+<circle cx="429.00" cy="82.00" r="12.5" fill="#e6edf4" stroke="#142e48" stroke-width="2.4"/>
+<circle cx="429.00" cy="125.00" r="12.5" fill="#e6edf4" stroke="#142e48" stroke-width="2.4"/>
+<circle cx="429.00" cy="194.00" r="12.5" fill="#e6edf4" stroke="#142e48" stroke-width="2.4"/>
+<circle cx="429.00" cy="237.00" r="12.5" fill="#e6edf4" stroke="#142e48" stroke-width="2.4"/>
+<path d="M264 55h-7v94h7" stroke="#1268c7" stroke-width="2.3" fill="none"/>
+<path d="M264 169h-7v94h7" stroke="#ed742e" stroke-width="2.3" fill="none"/>
+<path d="M240.00 33.00L240.00 257.00" stroke="#cad7e4" stroke-width="1.6" fill="none"/>
+</svg>

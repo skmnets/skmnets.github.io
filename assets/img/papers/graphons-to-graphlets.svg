@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="288" viewBox="0 0 480 288" role="img" stroke-linejoin="round" stroke-linecap="round"><title>From Graphons to Graphlets: A Graph-Limit Lens on Sparse Neural Connectivity and Training</title><desc>A step graphon and a four-node graphlet.</desc>
+<defs><linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f3f8f7"/><stop offset="1" stop-color="#e2efef"/></linearGradient></defs><rect width="480" height="288" rx="18" fill="url(#paper)"/>
+<g transform="translate(119 144) ">
+<rect x="-70.85" y="-70.85" width="16.57" height="16.57" rx="1.4" fill="#122f48"/>
+<rect x="-70.85" y="-52.98" width="16.57" height="16.57" rx="1.4" fill="#122f48"/>
+<rect x="-52.98" y="-70.85" width="16.57" height="16.57" rx="1.4" fill="#122f48"/>
+<rect x="-70.85" y="-35.1" width="16.57" height="16.57" rx="1.4" fill="#007f7e"/>
+<rect x="-35.1" y="-70.85" width="16.57" height="16.57" rx="1.4" fill="#007f7e"/>
+<rect x="-70.85" y="-17.23" width="16.57" height="16.57" rx="1.4" fill="#122f48"/>
+<rect x="-17.23" y="-70.85" width="16.57" height="16.57" rx="1.4" fill="#122f48"/>
+<rect x="0.65" y="-70.85" width="16.57" height="16.57" rx="1.4" fill="#bde4dc"/>
+<rect x="-70.85" y="0.65" width="16.57" height="16.57" rx="1.4" fill="#bde4dc"/>
+<rect x="18.52" y="-70.85" width="16.57" height="16.57" rx="1.4" fill="#b1d7d9"/>
+<rect x="-70.85" y="18.52" width="16.57" height="16.57" rx="1.4" fill="#b1d7d9"/>
+<rect x="36.4" y="-70.85" width="16.57" height="16.57" rx="1.4" fill="#d2eae7"/>
+<rect x="-70.85" y="36.4" width="16.57" height="16.57" rx="1.4" fill="#d2eae7"/>
+<rect x="-70.85" y="54.27" width="16.57" height="16.57" rx="1.4" fill="#d2eae7"/>
+<rect x="54.27" y="-70.85" width="16.57" height="16.57" rx="1.4" fill="#d2eae7"/>
+<rect x="-52.98" y="-52.98" width="16.57" height="16.57" rx="1.4" fill="#122f48"/>
+<rect x="-52.98" y="-35.1" width="16.57" height="16.57" rx="1.4" fill="#122f48"/>
+<rect x="-35.1" y="-52.98" width="16.57" height="16.57" rx="1.4" fill="#122f48"/>
+<rect x="-17.23" y="-52.98" width="16.57" height="16.57" rx="1.4" fill="#204c65"/>
+<rect x="-52.98" y="-17.23" width="16.57" height="16.57" rx="1.4" fill="#204c65"/>
+<rect x="0.65" y="-52.98" width="16.57" height="16.57" rx="1.4" fill="#d2eae7"/>
+<rect x="-52.98" y="0.65" width="16.57" height="16.57" rx="1.4" fill="#d2eae7"/>
+<rect x="18.52" y="-52.98" width="16.57" height="16.57" rx="1.4" fill="#007f7e"/>
+<rect x="-52.98" y="18.52" width="16.57" height="16.57" rx="1.4" fill="#007f7e"/>
+<rect x="-52.98" y="36.4" width="16.57" height="16.57" rx="1.4" fill="#b1d7d9"/>
+<rect x="36.4" y="-52.98" width="16.57" height="16.57" rx="1.4" fill="#b1d7d9"/>
+<rect x="-52.98" y="54.27" width="16.57" height="16.57" rx="1.4" fill="#b1d7d9"/>
+<rect x="54.27" y="-52.98" width="16.57" height="16.57" rx="1.4" fill="#b1d7d9"/>
+<rect x="-35.1" y="-35.1" width="16.57" height="16.57" rx="1.4" fill="#122f48"/>
+<rect x="-35.1" y="-17.23" width="16.57" height="16.57" rx="1.4" fill="#007f7e"/>
+<rect x="-17.23" y="-35.1" width="16.57" height="16.57" rx="1.4" fill="#007f7e"/>
+<rect x="-35.1" y="0.65" width="16.57" height="16.57" rx="1.4" fill="#bde4dc"/>
+<rect x="0.65" y="-35.1" width="16.57" height="16.57" rx="1.4" fill="#bde4dc"/>
+<rect x="-35.1" y="18.52" width="16.57" height="16.57" rx="1.4" fill="#d2eae7"/>
+<rect x="18.52" y="-35.1" width="16.57" height="16.57" rx="1.4" fill="#d2eae7"/>
+<rect x="36.4" y="-35.1" width="16.57" height="16.57" rx="1.4" fill="#b1d7d9"/>
+<rect x="-35.1" y="36.4" width="16.57" height="16.57" rx="1.4" fill="#b1d7d9"/>
+<rect x="54.27" y="-35.1" width="16.57" height="16.57" rx="1.4" fill="#d2eae7"/>
+<rect x="-35.1" y="54.27" width="16.57" height="16.57" rx="1.4" fill="#d2eae7"/>
+<rect x="-17.23" y="-17.23" width="16.57" height="16.57" rx="1.4" fill="#122f48"/>
+<rect x="-17.23" y="0.65" width="16.57" height="16.57" rx="1.4" fill="#b1d7d9"/>
+<rect x="0.65" y="-17.23" width="16.57" height="16.57" rx="1.4" fill="#b1d7d9"/>
+<rect x="18.52" y="-17.23" width="16.57" height="16.57" rx="1.4" fill="#bde4dc"/>
+<rect x="-17.23" y="18.52" width="16.57" height="16.57" rx="1.4" fill="#bde4dc"/>
+<rect x="36.4" y="-17.23" width="16.57" height="16.57" rx="1.4" fill="#bde4dc"/>
+<rect x="-17.23" y="36.4" width="16.57" height="16.57" rx="1.4" fill="#bde4dc"/>
+<rect x="-17.23" y="54.27" width="16.57" height="16.57" rx="1.4" fill="#b1d7d9"/>
+<rect x="54.27" y="-17.23" width="16.57" height="16.57" rx="1.4" fill="#b1d7d9"/>
+<rect x="0.65" y="0.65" width="16.57" height="16.57" rx="1.4" fill="#122f48"/>
+<rect x="0.65" y="18.52" width="16.57" height="16.57" rx="1.4" fill="#007f7e"/>
+<rect x="18.52" y="0.65" width="16.57" height="16.57" rx="1.4" fill="#007f7e"/>
+<rect x="0.65" y="36.4" width="16.57" height="16.57" rx="1.4" fill="#007f7e"/>
+<rect x="36.4" y="0.65" width="16.57" height="16.57" rx="1.4" fill="#007f7e"/>
+<rect x="54.27" y="0.65" width="16.57" height="16.57" rx="1.4" fill="#007f7e"/>
+<rect x="0.65" y="54.27" width="16.57" height="16.57" rx="1.4" fill="#007f7e"/>
+<rect x="18.52" y="18.52" width="16.57" height="16.57" rx="1.4" fill="#122f48"/>
+<rect x="18.52" y="36.4" width="16.57" height="16.57" rx="1.4" fill="#007f7e"/>
+<rect x="36.4" y="18.52" width="16.57" height="16.57" rx="1.4" fill="#007f7e"/>
+<rect x="54.27" y="18.52" width="16.57" height="16.57" rx="1.4" fill="#122f48"/>
+<rect x="18.52" y="54.27" width="16.57" height="16.57" rx="1.4" fill="#122f48"/>
+<rect x="36.4" y="36.4" width="16.57" height="16.57" rx="1.4" fill="#122f48"/>
+<rect x="36.4" y="54.27" width="16.57" height="16.57" rx="1.4" fill="#122f48"/>
+<rect x="54.27" y="36.4" width="16.57" height="16.57" rx="1.4" fill="#122f48"/>
+<rect x="54.27" y="54.27" width="16.57" height="16.57" rx="1.4" fill="#122f48"/>
+</g>
+<path d="M210 144h35m-8-8 8 8-8 8" fill="none" stroke="#204c65" stroke-width="3" />
+<path d="M276 141 343 63" fill="none" stroke="#122f48" stroke-width="7" />
+<path d="M343 63 410 141" fill="none" stroke="#122f48" stroke-width="7" />
+<path d="M410 141 276 141" fill="none" stroke="#e26948" stroke-width="7" />
+<path d="M410 141 343 219" fill="none" stroke="#122f48" stroke-width="7" />
+<path d="M276 141 343 219" fill="none" stroke="#122f48" stroke-width="7" />
+<circle cx="276" cy="141" r="16" fill="#007f7e" stroke="#ffffff" stroke-width="2.5"/>
+<circle cx="343" cy="63" r="16" fill="#122f48" stroke="#ffffff" stroke-width="2.5"/>
+<circle cx="410" cy="141" r="16" fill="#007f7e" stroke="#ffffff" stroke-width="2.5"/>
+<circle cx="343" cy="219" r="16" fill="#122f48" stroke="#ffffff" stroke-width="2.5"/>
+</svg>

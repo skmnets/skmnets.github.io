@@ -1,12 +1,12 @@
 ---
-layout: page
+layout: skm
 title: Community Information Horizons in Discrete Graph Diffusion
 description: "How much noise can we add before communities become hard to detect?"
 importance: 2
 category: Conference papers
 ---
 
-<link rel="stylesheet" href="/assets/css/scholar.css">
+![Original overview figure from the paper](/assets/img/papers/graph-diffusion-original.webp){: .project-figure }
 
 We studied a diffusion process that randomly refreshes edges. As diffusion proceeds, the connection probabilities within and across communities get closer.
 
